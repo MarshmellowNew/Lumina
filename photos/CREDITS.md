@@ -700,3 +700,103 @@
 - Феррари 23: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:1963-05-19_Ferrari_Nr._111_von_Parkes_(Wrack).jpg
 - Мерседес 300SL 23: Johannes Maximilian, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W_198_IAA_2019_JM_1001.jpg
 - Джип 23: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5435469828).jpg
+- Пикап 23: SG2012, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Ford_pickup_truck_(1946)_-_14453320294.jpg
+- БМВ 23: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_BMW_motorbike_in_the_Hedingham_Castle_Classic_and_Vintage_Show_-_geograph.org.uk_-_6242319.jpg
+- Тесла 23: Steve Jurvetson from Los Altos, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_Library_(3791375084).jpg
+- Мустанг 24: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_Bullitt,_GIMS_18,_Le_Grand-Saconnex_(1X7A1278).jpg
+- Феррари 24: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ferrari_F430_11.jpg
+- Мерседес 300SL 24: Granada, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20181208_Retro_Classic_Bavaria_Mercedes_Benz_300SL_R107_850_3316.jpg
+- Джип 24: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5434855329).jpg
+- Пикап 24: dave_7 from Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1949_Austin_A40_pickup_truck_-_Flickr_-_dave_7_(1).jpg
+- БМВ 24: Ypsilon from Finland, CC0, https://commons.wikimedia.org/wiki/File:BMW_cars_at_Lahti_classic_motor_show_2016.jpg
+- Тесла 24: Fallaner, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jordan_2021_P367_Amman_Wedding_Car_Tesla_Model_X.jpg
+- Мустанг 25: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Automeile_auf_dem_Kartoffelmarkt,_Ford_Mustang_--_2019_--_9909.jpg
+- Феррари 25: Unknown photographer, Public domain, https://commons.wikimedia.org/wiki/File:1961-09-24_Coppa_Fagioli_Ferrari_250_2025GT_Conti.jpg
+- Мерседес 300SL 25: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:W%C3%BCrgau_Bergrennen_Daimler_Benz_300_SL_1959_20190922-RM-9221513.jpg
+- Джип 25: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5435466948).jpg
+- Пикап 25: dave_7 from Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:International_pickup_truck_-_Flickr_-_dave_7.jpg
+- Италия: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manarola_NW_Cemetery_Corniglia_Monterosso_Cinque_Terre_Sep23_A7C_06872.jpg
+- Греция: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:07-17-2012_-_Emborio_-_Emporio_-_Santorini_-_Greece_-_11.jpg
+- Индия: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Streets.jpg
+- Египет: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nile_crocodile_(Crocodylus_niloticus)_and_Egyptian_geese_Serengeti.jpg
+- Россия: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Moskvina_house.jpg
+- Кения: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Maasai_Mara_savanna_landscape,_Kenya.jpg
+- Новая Зеландия: Stephen Milner, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stephen_Milner_New_Zealand_landscape_photographer.png
+- Италия 2: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg
+- Греция 2: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:07-17-2012_-_Emborio_-_Emporio_-_Santorini_-_Greece_-_16.jpg
+- Индия 2: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Street.jpg
+- Египет 2: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_Litter_R01.jpg
+- Россия 2: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_the_Suzdal._Paraskeva_Pyatnitsa_Church_and_Resurrection_of_Christ.jpg
+- Кения 2: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trees_and_savanna,_Northern_Mara,_Kenya.jpg
+- Новая Зеландия 2: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:View_from_McQueens_Pass_towards_Lyttelton_Harbour,_New_Zealand.jpg
+- Италия 3: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trail_586_Vineyards_Volastra_Hikers_Cinque_Terre_Sep23_R16_07500.jpg
+- Греция 3: Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg
+- Индия 3: Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mezquita_Jama_Masjid,_Jaipur,_India,_2009-12-05_DD_0007.jpg
+- Египет 3: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_Ships_R13.jpg
+- Россия 3: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Pokrovsky_convent._img_015.jpg
+- Кения 3: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Savanna_landscape_with_trees,_Northern_Mara,_Kenya.jpg
+- Новая Зеландия 3: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Camp_Saddle,_Craigieburn_Range,_New_Zealand_14.jpg
+- Италия 4: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Alley_Volastra_Cinque_Terre_Italy_Sep23_A7C_06820.jpg
+- Греция 4: Norbert Nagel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:07-17-2012_-_Emborio_-_Emporio_-_Santorini_-_Greece_-_17.jpg
+- Индия 4: Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mezquita_Jama_Masjid,_Jaipur,_India,_2009-12-05_DD_0006.jpg
+- Египет 4: Marc Ryckaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nile_Rowing_Boats_R01.jpg
+- Россия 4: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Pokrovsky_convent._img_036.jpg
+- Кения 4: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tree_in_the_savanna,_Northern_Mara_Conservancy,_Kenya.jpg
+- Новая Зеландия 4: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mt_Technical_from_Lewis_tops,_Lewis_Pass_Scenic_Reserve,_New_Zealand_06.jpg
+- Италия 5: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Riomaggiore_From_Ferry_Cinque_Terre_Italy_Sep23_A7C_07414.jpg
+- Греция 5: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bell_tower_-_Ypapanti_cathedral_-_Fira_-_Santorini_-_Greece_-_01.jpg
+- Индия 5: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Downtown.jpg
+- Египет 5: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_R02.jpg
+- Россия 5: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_Saints_Peter_and_Paul.jpg
+- Кения 5: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Northern_Mara_savanna_landscape,_Kenya.jpg
+- Новая Зеландия 5: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_06.jpg
+- Италия 6: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trail_586_Marker_Volastra_Cinque_Terre_Italy_Sep23_A7C_06817.jpg
+- Греция 6: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rowing_boat_on_a_house_roof_-_Fira_-_Santorini_-_Greece_-_02.jpg
+- Индия 6: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Portal,_Pitam_Niwas_Chowk,_City_Palace,_Jaipur,_20191218_1000_9059.jpg
+- Египет 6: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_R09.jpg
+- Россия 6: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Ascension_Church_of_the_Alexandrovsky_Monastery.jpg
+- Кения 6: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wildebeest_Border_Tanzania_Kenya_Nov26_A7R_07511.jpg
+- Новая Зеландия 6: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_17.jpg
+- Италия 7: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Altar_Nostra_Signora_Salute_Volastra_Cinque_Terre_Sep23_A7C_06813.jpg
+- Греция 7: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Highspeed_6_-_Hellenic_Seaways_-_Santorini_-_Greece_-_02.jpg
+- Индия 7: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Market.jpg
+- Египет 7: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R04.jpg
+- Россия 7: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal_-_Spaso-Yevfimiyev_Monastery,_fortification.jpg
+- Кения 7: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Elephant_in_savanna,_Northern_Mara,_Kenya.jpg
+- Новая Зеландия 7: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_16.jpg
+- Италия 8: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ferry_SP4461_Riomaggiore_Cinque_Terre_Sep23_A7C_07311.jpg
+- Греция 8: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Santorin_(GR),_Fira_--_2017_--_2624.jpg
+- Индия 8: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Panorama.jpg
+- Египет 8: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R24.jpg
+- Россия 8: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_the_Resurrection_of_Christ._img_08.jpg
+- Кения 8: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Secretary_bird_in_savanna,_Maasai_Mara,_Kenya.jpg
+- Новая Зеландия 8: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_11.jpg
+- Италия 9: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trail_502_Climb_Manarola_Volastra_Cinque_Terre_Sep23_A7C_06867.jpg
+- Греция 9: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Crater_rim_-_Fira_-_Santorini_-_Greece_-_10.jpg
+- Индия 9: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20191218_Jaipur,_Gate,_Tulsi_Marg_Street,_1122_9114.jpg
+- Египет 9: Marc Ryckaert, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Luxor_Nile_R01.jpg
+- Россия 9: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Pokrovsky_convent._img_014.jpg
+- Кения 9: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_south-east_from_the_south-west_of_Taita_Hills_Game_Lodge_within_the_Taita_Hills_Wildlife_Sanctuary_in_Kenya_3.jpg
+- Новая Зеландия 9: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_05.jpg
+- Италия 10: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manarola_NW_Corniglia_Monterosso_Cinque_Terre_Sep23_A7C_06838.jpg
+- Греция 10: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Boutique_in_Fira_-_Santorini_-_Greece_-_01.jpg
+- Индия 10: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Downtown,_Panorama.jpg
+- Египет 10: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_Ships_R12.jpg
+- Россия 10: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_the_Resurrection_of_Christ._img_07.jpg
+- Кения 10: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Breakfast_on_savanna_after_balloon_safari,_Maasai_Mara,_Kenya.jpg
+- Новая Зеландия 10: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_22.jpg
+- Италия 11: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sign_Trail_587_Corniglia_La_Cigoletta_Cinque_Terre_Sep23_A7C_06973.jpg
+- Греция 11: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:07-17-2012_-_Emborio_-_Emporio_-_Santorini_-_Greece_-_27.jpg
+- Индия 11: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20191218_Jaipur,_Gate,_Tulsi_Marg_Street,_1120_9108.jpg
+- Египет 11: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R23.jpg
+- Россия 11: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_the_Resurrection_of_Christ._img_02.jpg
+- Кения 11: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Hut_2_of_the_Lions_Bluff_Lodge_overlooking_the_savanna_in_LUMO_Community_Wildlife_Sanctuary,_Kenya_2.jpg
+- Новая Зеландия 11: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_18.jpg
+- Италия 12: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Insulators_Electric_Line_Manarola_Cinque_Terre_Sep23_A7C_06892.jpg
+- Греция 12: Moonik, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Santorini_lighthouse,_Greece_001.jpg
+- Индия 12: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_City_Palace,_Procession.jpg
+- Египет 12: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_Sloops_R01.jpg
+- Россия 12: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Pokrovsky_convent._Wall_with_a_tower_02.jpg
+- Кения 12: Dr Peter James Chisholm, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Savannah_al_parc_nacional_Tsavo_East,_Kenya.jpg
+- Новая Зеландия 12: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_19.jpg
+- Италия 13: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ceiling_Pietro_Corniglia_Cinque_Terre_Sep23_A7C_06725.jpg
