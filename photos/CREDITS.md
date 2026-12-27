@@ -1000,3 +1000,103 @@
 - Берёзовая роща 12: ArildV, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Montane_Birch_forests_in_Torkilst%C3%B6ten_(winter).jpg
 - Маяк 12: Holly's Coastal View, CC0, https://commons.wikimedia.org/wiki/File:Coast_Lighthouse_Architecture.jpg
 - Горное озеро 13: King of Hearts, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lake_Willoughby_October_2021_003.jpg
+- Водопад 13: Basile Morin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tad_Hang_waterfalls_at_sunset,_Tad_Lo_village,_Bolaven_Plateau,_Laos.jpg
+- Закат на море 13: Reda Kerbush, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunset_over_the_North_Sea_in_Ostend.jpg
+- Ледник 13: AWeith, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Svitjordbreen_on_Svalbard_calving.jpg
+- Тропический пляж 13: Petar Milošević, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chaniotis_beach.jpg
+- Радуга 13: After Peter Paul Rubens, Public domain, https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_071.jpg
+- Берёзовая роща 13: ArildV, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Montane_Birch_forests_in_Torkilst%C3%B6ten_(winter)b.jpg
+- Маяк 13: Dr Neil Clifton, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Lizard,_South_West_Coast_Path_and_lighthouse_-_geograph.org.uk_-_1826283.jpg
+- Горное озеро 14: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Zagedan_Ridge,_Zagedan_Valley,_Caucasus_Mountains,_Karachay-Cherkessia.jpg
+- Водопад 14: Petrusarif, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Grenjengan_Kembar_waterfall_in_Magelang_Regency,_Indonesia.jpg
+- Закат на море 14: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sunset_on_the_sea_in_Komodo_National_Park,_Indonesia,_20250826_1753_3754.jpg
+- Ледник 14: Roy Egloff, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CH.VS.Zermatt_2022-12-28_Matterhorn-Glacier-Paradise_5094_3x2-R_9K.jpg
+- Тропический пляж 14: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Princetown_(AU),_Port_Campbell_National_Park,_Twelve_Apostles_--_2019_--_0930.jpg
+- Радуга 14: Robert Seldon Duncanson, Public domain, https://commons.wikimedia.org/wiki/File:Landscape_with_Rainbow,_1859,_by_Robert_S._Duncanson_-_SAAM_-_DSC00839.JPG
+- Берёзовая роща 14: Arild Vågen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ljungdalen_July_2013_05.jpg
+- Маяк 14: Ross Dunn, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Coast_near_the_Portland_Head_Lighthouse_(34780000291).jpg
+- Горное озеро 15: Giorgi Balakhadze, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lake_Grdzeli,_Lagodekhi_Protected_Area,_Georgia.jpg
+- Водопад 15: Dominicus Johannes Bergsma, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bergtocht_van_Gimillan_(1805m.)_naar_Colle_Tsa_S%C3%A8tse_in_Cogne_Valley_(Itali%C3%AB)._Waterval_boven_Gimillan_gedeeltelijk_in_de_mist_03.jpg
+- Закат на море 15: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sunset_on_the_sea_in_Komodo_National_Park,_Indonesia,_20250825_1748_3313.jpg
+- Ледник 15: Roy Egloff, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CH.GR.Pontresina_2024-02-28_Morteratsch-Glacier_9059_3x2-R.jpg
+- Тропический пляж 15: Hans A. Rosbach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Puvar_20080220-1.jpg
+- Радуга 15: Peter Paul Rubens, Public domain, https://commons.wikimedia.org/wiki/File:Rubens_Peter_Paul_-_Landscape_with_a_Rainbow.jpg
+- Берёзовая роща 15: H. Zell, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Birch_-_Hornisgrinde.jpg
+- Горное озеро 16: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Lake_Raduzhnoye,_Lake_view,_Ergaki_Range,_Sayan_Mountains,_Russia.jpg
+- Водопад 16: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Firehole_River,_Abflusskanal_des_Excelsior_Geysirs_--_2022_--_2572-4.jpg
+- Закат на море 16: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sunset_on_the_sea_in_Komodo_National_Park,_Indonesia,_20250825_1755_3328.jpg
+- Ледник 16: Maryliflower, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Glacier_valley_in_Khan_Tengri_Nature_Park,_Tien_Shan.jpg
+- Тропический пляж 16: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Zoutelande_(NL),_Strand,_Blick_auf_die_Nordsee_--_2022_--_4984.jpg
+- Радуга 16: Joseph Wright of Derby, Public domain, https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_-_Landscape_with_a_Rainbow_-_B2014.19_-_Yale_Center_for_British_Art.jpg
+- Берёзовая роща 16: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Autumn_Birch_Stakrimo_Padum_Oct22_A7C_03783.jpg
+- Горное озеро 17: Rohit Sharma, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Krishansar_Lake,_Sonmarg,_Kashmir_valley,_India_01.jpg
+- Водопад 17: Martin Falbisoner, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Selfoss_July_2014.JPG
+- Закат на море 17: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sunset_on_the_sea_in_Komodo_National_Park,_Indonesia,_20250825_1751_3320.jpg
+- Ледник 17: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:View_of_glacier_in_Skaftafell_National_Park,_Hornafj%C3%B6r%C3%B0ur_municipality,_Iceland,_20240719_1810_2808.jpg
+- Тропический пляж 17: Uoaei1, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Preveli_Palm_Beach_Panorama_02.JPG
+- Радуга 17: Francis Bourgeois, Public domain, https://commons.wikimedia.org/wiki/File:Bourgeois_Landscape_with_a_rainbow.jpg
+- Берёзовая роща 17: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Birchwood_Slavnoe_2012_G1.jpg
+- Горное озеро 18: Frank Schulenburg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lake_Helen_in_June_2022-6022.jpg
+- Водопад 18: Dominicus Johannes Bergsma., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_05.jpg
+- Закат на море 18: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sunset_on_the_sea_in_Komodo_National_Park,_Indonesia,_20250825_1754_3326.jpg
+- Ледник 18: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:View_of_glacier_in_Skaftafell_National_Park,_Hornafj%C3%B6r%C3%B0ur_municipality,_Iceland,_20240719_1810_2813.jpg
+- Тропический пляж 18: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rapanui_Rock_during_sunset,_Sumner,_Christchurch,_New_Zealand.jpg
+- Радуга 18: After Peter Paul Rubens, Public domain, https://commons.wikimedia.org/wiki/File:Copy_after_Rubens_-_Landscape_with_a_rainbow_-_M.Ob.319_MNW_-_National_Museum_in_Warsaw.jpg
+- Берёзовая роща 18: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shila_Tsarap_Mountains_Zanskar_Oct22_A7C_04113.jpg
+- Горное озеро 19: Tobias Alt, Tobi 87, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Peyto_Lake-Banff_NP-Canada.jpg
+- Водопад 19: Dominicus Johannes Bergsma., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_09.jpg
+- Закат на море 19: Rony Barua, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunset_patenga_sea_beach.JPG
+- Ледник 19: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Fjalls%C3%A1rl%C3%B3n_glacier_lake,_Iceland,_20240719_1720_2774.jpg
+- Тропический пляж 19: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cala_de_la_Granadella,_J%C3%A1vea,_Espa%C3%B1a,_2014-07-01,_DD_37.JPG
+- Радуга 19: Colin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Glen_Coe_Rainbow.jpg
+- Берёзовая роща 19: Arnoldius, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Herne_Halde_Constantin_birches.jpg
+- Горное озеро 20: Florian Fuchs, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Herbert_Lake_beim_Icefields_Parkway.jpg
+- Водопад 20: Ludvig14, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:RuskealaWaterfalls_DJI_0270.jpg
+- Закат на море 20: Nir B. Gurung, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg
+- Ледник 20: Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Franz_Josef_Glacier_14.jpg
+- Тропический пляж 20: Radomianin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wustrow_peninsula_beach_with_coastal_cliffs,_2026-09-07.jpg
+- Радуга 20: Pudelek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rainbow_in_Podlasie.JPG
+- Берёзовая роща 20: W.carter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dense_vegetation_on_the_shore_of_Brofjorden_at_Lah%C3%A4lla_1.jpg
+- Горное озеро 21: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Zagedan_mountain_lakes_before_sunset,_Caucasus_Mountains,_Karachay-Cherkessia.jpg
+- Водопад 21: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gullfoss,_Su%C3%B0urland,_Islandia,_2014-08-16,_DD_119.JPG
+- Закат на море 21: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_sunset_on_the_Mediterranean_sea,_Pigeon_Rocks,_Beirut,_Lebanon.jpg
+- Ледник 21: Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Franz_Josef_Glacier_25.jpg
+- Тропический пляж 21: Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Playa_Maya,_Ko_Phi_Phi,_Tailandia,_2013-08-19,_DD_13.JPG
+- Радуга 21: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rainbow_over_Samburu_National_Reserve_landscape,_Kenya.jpg
+- Берёзовая роща 21: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Senden,_Venner_Moor_--_2016_--_5869.jpg
+- Горное озеро 22: Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Blue_Lake_in_Mount_Cook_National_Park.jpg
+- Водопад 22: A4ernyh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%80%D0%BE%D0%B3%D0%B8_%D0%A3%D0%BB%D1%83-%D0%A3%D0%B7%D0%B5%D0%BD%D1%8C.jpg
+- Закат на море 22: Benjamin Smith, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Le_Grau-du-Roi_-_Sunset_over_the_port%27s_canal_-_01.jpg
+- Ледник 22: Ximonic, Simo Räsänen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Glacier_du_Mont_Mallet_(Glacier_du_G%C3%A9ant)_%26_Mont_Blanc,_2010_July.jpg
+- Тропический пляж 22: Radomianin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Baltic_Sea_view_from_Schmiedeberg_hill_in_Rerik,_2025-06-23.jpg
+- Радуга 22: Barbara Bodichon, CC0, https://commons.wikimedia.org/wiki/File:Barbara_Bodichon_-_Landscape_with_Rainbow_-_B1991.23.2(5)_-_Yale_Center_for_British_Art.jpg
+- Берёзовая роща 22: Veteran hiker, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D1%80%D1%91%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BB%D0%B5%D1%81_%D0%B2_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5_%D1%83%D1%82%D1%91%D1%81%D0%B0_%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%B5%D1%80.jpg
+- Горное озеро 23: Oliylkaeng, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Piz_Traunter_Ovas.jpg
+- Водопад 23: Basile Morin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tad_Hang_waterfalls,_Tad_Lo_village,_Bolaven_Plateau,_Laos.jpg
+- Закат на море 23: Ansgar Koreng, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:North_Sea_Sunset,_1807042229,_ako.jpg
+- Ледник 23: Ximonic (Simo Räsänen), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Trail_to_Morteratsch_Glacier_in_2012_July.jpg
+- Тропический пляж 23: Martin Falbisoner, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulum_-_God_of_the_Winds_Temple_03.JPG
+- Берёзовая роща 23: Achim Lammerts (Syntaxys), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2026-03-21_Z5-2120_Achim-Lammerts_Fomitopsis-betulina.jpg
+- Горное озеро 24: King of Hearts, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Silver_Lake_Mammoth_September_2016_001.jpg
+- Водопад 24: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hestava%C3%B0sfoss_Waterfall,_Iceland,_20240720_1334_3003.jpg
+- Закат на море 24: Galib Tufan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunset_on_Arabian_Sea_from_Kochi_baclwater_and_sea_cruise_00027_(cropped).jpg
+- Ледник 24: Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fox_Glacier_in_Westland_National_Park_01.jpg
+- Тропический пляж 24: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Peterborough_(AU),_Port_Campbell_National_Park,_Worm_Bay_--_2019_--_0863.jpg
+- Берёзовая роща 24: Alexander Novikov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Berezovaya-rosha-001.jpg
+- Горное озеро 25: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Zagedan_Lakes,_Mountain_cirque,_Caucasus_Mountains.jpg
+- Водопад 25: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Fosstorfufoss_Waterfall,_Iceland,_20240720_1402_3072.jpg
+- Закат на море 25: Radomianin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunset_with_keelboats,_Warnem%C3%BCnde.jpg
+- Ледник 25: Tuxyso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Girl_Posing_at_Glacier_Point_Yosemite_2013.jpg
+- Тропический пляж 25: Radomianin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Seal_Rocks,_Ocean_Beach,_San_Francisco.jpg
+- Берёзовая роща 25: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Villingen-Schwenningen,_Schwenningen,_Schwenninger_Moos,_Birke_--_2025_--_8327.jpg
+- Горное озеро 26: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Chola_Mountain_Lake,_Nepal.jpg
+- Водопад 26: This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Z, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mesa_Potamos_Waterfall_HDR.jpg
+- Закат на море 26: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sunset_on_the_coast_of_Miyajima_island,_20240816_1804_4108.jpg
+- Ледник 26: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Brei%C3%B0amerkurj%C3%B6kull_glacier,_Iceland,_20240719_1514_2687.jpg
+- Тропический пляж 26: Ansgar Koreng, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Strandkorb_bei_Sonnenaufgang.jpg
+- Берёзовая роща 26: kallerna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Joutsij%C3%A4rven_kierros_1.jpg
+- Горное озеро 27: Rolfmueller, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mountain_Lake_Virginia_lakeview.jpg
+- Водопад 27: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waterfall,_Oguz_(_1090522).jpg
+- Закат на море 27: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunset,_Kuta,_Bali,_Indonesia,_20220825_1752_0877.jpg
+- Ледник 27: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Brei%C3%B0amerkurj%C3%B6kull_glacier,_Iceland,_20240719_1427_2618.jpg
+- Тропический пляж 27: Chmee2, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Senecio_leucanthemifolius_on_the_beach_close_to_%C3%93rzola_on_Lanzarote,_June_2013_(4).jpg
