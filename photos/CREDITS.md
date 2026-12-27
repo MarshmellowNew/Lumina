@@ -500,3 +500,103 @@
 - Эдинбургский замок: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg
 - Эдинбургский замок 2: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_St_Margaret%27s_Chapel_20211019.jpg
 - Эдинбургский замок 3: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_gate_20211019.jpg
+- Эдинбургский замок 4: Peulle, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_dec.23_(2).jpg
+- Эдинбургский замок 5: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Scott_Monument_20211019.jpg
+- Эдинбургский замок 6: Peulle, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_dec.23_(3).jpg
+- Эдинбургский замок 7: Stefan Schäfer, Lich, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BandSergeantMajor_RoyalRegimentofScotland.jpg
+- Эдинбургский замок 8: Virtual-Pano, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:City_of_Edinburgh_-_Edinburgh_Castle,_Gate_House_-_20190813221636.jpg
+- Эдинбургский замок 9: Eusebius, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_castle_-_Nemo_me_impune_lacessit.jpg
+- Эдинбургский замок 10: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ross_Fountain_and_Castle,_Edinburgh_(IMG_20190628_175956).jpg
+- Эдинбургский замок 11: Peulle, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Half-Moon_battery_Edinburgh_Castle_dec.23.jpg
+- Эдинбургский замок 12: Syrio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Seagull_Edinburgh_castle_02.jpg
+- Эдинбургский замок 13: Saffron Blaze, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_Rock.jpg
+- Эдинбургский замок 14: Saffron Blaze, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_Overview.jpg
+- Эдинбургский замок 15: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Castle,_City_of_Edinburgh_(IMG_20190628_180330).jpg
+- Эдинбургский замок 16: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_cannon_and_old_town_20211020.jpg
+- Эдинбургский замок 17: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_from_Salisbury_Crags_panosphere_20211019.jpg
+- Эдинбургский замок 18: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Arthur%27s_Seat-20110904-RM-121450.jpg
+- Мустанг: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_convertible_Oldtimertreffen_Ebern_2019_6200138.jpg
+- Феррари: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191233_A.jpg
+- Роллс-Ройс: Palauenc05, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rolls_Royce_1926_Phantom_I_(Detail).jpg
+- Астон Мартин: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aston_Martin,_Techno-Classica_2018,_Essen_(IMG_9411).jpg
+- Мерседес 300SL: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:2007-07-22_Mercedes-Benz_300_SL_Roadster_(Foto_Sp).jpg
+- Ситроен 2CV: Hugo LUC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cochonou_2CV_vehicle_of_advertising_caravan_from_Tour_de_France_2024.jpg
+- Джип: Artaxerxes, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Rubicon_Montpelier_VT_October_2016.jpg
+- Пикап: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chevrolet_Pickup_Truck_Mod_Kulmbach_2018_P6170255.jpg
+- БМВ: Wad53, CC0, https://commons.wikimedia.org/wiki/File:Man_photographing_a_classic_BMW.jpg
+- Тесла: WrS.tm.pl, Public domain, https://commons.wikimedia.org/wiki/File:Tesla_Y_electric_car_with_license_plates_from_Tomasz%C3%B3w_Mazowiecki._Tomasz%C3%B3w_Mazowiecki,_Poland.jpg
+- Мустанг 2: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_Oldtimertreffen_Ebern_2019_6200563.jpg
+- Феррари 2: Werner Bayer OR http://www.wbayer.com OR http://www.facebook.com/wbayercom, CC0, https://commons.wikimedia.org/wiki/File:Silver_Ferrari_Luxury_Sports_Car.jpg
+- Роллс-Ройс 2: Anna Anichkova, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2009_05_31_3880_Rolls-Royce.jpg
+- Астон Мартин 2: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DB5_Shooting_Brake,_TC_24,_Essen_(TCE42850).jpg
+- Мерседес 300SL 2: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SL,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0197-RR).jpg
+- Ситроен 2CV 2: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_2_CV_Charleston_(2015-08-29_3174_b).jpg
+- Джип 2: Oleg Yunakov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_with_off-road_tuning.jpg
+- Пикап 2: dave_7 from Lethbridge, Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Willys_Jeep_pickup_truck_(16447399495).jpg
+- БМВ 2: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_Le_Grand_Mk2_(1964)_Classic-Days_2022_DSC_0224.jpg
+- Тесла 2: AlfredMango, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_picture_of_a_Tesla_car_in_Yildiz_Technical_University.jpg
+- Мустанг 3: Crisco 1492, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1967_Ford_Mustang,_Blenheim_Classics_Auto_Show,_Blenheim,_Ontario,_2025-06-21_03.jpg
+- Феррари 3: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191118.jpg
+- Роллс-Ройс 3: NorbertNagel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cavour_monument_and_white_vintage_car,_Verona_-_2026-09-12.jpg
+- Астон Мартин 3: mattbuck (category), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nottingham_Autokarna_MMB_22_Aston_Martin_DB5.jpg
+- Мерседес 300SL 3: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SL_Replica,_Bj._2002_(2018-06-03_Sp_r).JPG
+- Ситроен 2CV 3: Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Citroen_2CV_AZ.jpg
+- Джип 3: Oleg Yunakov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_off-road.jpg
+- Пикап 3: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Classic_Days_2019,_Berlin_(CDB90053).jpg
+- БМВ 3: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_BMW_Mini_--_2019_--_7207-13.jpg
+- Тесла 3: Artaxerxes, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tesla_S_Ben_and_Jerry_design_car_Main_Street_downtown_Montpelier_VT_October_2016_front_view.jpg
+- Мустанг 4: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_5312665.jpg
+- Феррари 4: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191049.jpg
+- Мерседес 300SL 4: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SL,_TC_24,_Essen_(TCE43470).jpg
+- Ситроен 2CV 4: Berthold Werner, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Citroen_2CV_BW_2017-07-16_13-50-53.jpg
+- Джип 4: Drakeerv, CC0, https://commons.wikimedia.org/wiki/File:Jeep_TJ_in_a_Mud_Puddle.jpg
+- Пикап 4: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Classic_Days_2019,_Berlin_(CDB90055).jpg
+- БМВ 4: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Monopoletta_(1950)_Classic-Days_2022_IMG_6995.jpg
+- Тесла 4: John Mayo-Smith MSP, LLC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Elon_Musk_kaj_aligatoroj_(agresaj_komercaj_konkurenculoj).jpg
+- Мустанг 5: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_Oldtimertreffen_Ebern_2019_6200043.jpg
+- Феррари 5: Matyáš Solařík, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ferrari_LaFerrari_at_the_Ferrari_museum.jpg
+- Мерседес 300SL 5: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%26_Mercedes-Benz_300_SL_(W_198)_%E2%80%93_Frontansicht,_10._August_2011,_D%C3%BCsseldorf.jpg
+- Ситроен 2CV 5: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Citroen_2_CV_Dolly,_Bj._1987_(2012-06-10_Sp_b).JPG
+- Джип 5: Dinkun Chen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:JEEP_WRANGLER_(JL)_China_(8).jpg
+- Пикап 5: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sachs-Franken-Classic-2018_Chevrolet_Pick_Up_Buchert_Senertec_P5200790.jpg
+- БМВ 5: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_328_Intertyp_(1936)_Classic-Days_2022_DSC_0226.jpg
+- Тесла 5: Ivan Radic, CC BY 2.0, https://commons.wikimedia.org/wiki/File:TESLA_badge_on_a_car.jpg
+- Мустанг 6: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_Oldtimertreffen_Ebern_2019_6200116.jpg
+- Феррари 6: 35mmMan, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Ferrari_Racing_Car_Classic_%26_Sports_Car_Show_2016.jpg
+- Мерседес 300SL 6: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SL_Roadster_(W_198_II)-_6280066.jpg
+- Ситроен 2CV 6: Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Citroen_2CV_6_aa.jpg
+- Джип 6: Dinkun Chen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:JEEP_WRANGLER_(JL)_China_(2).jpg
+- Пикап 6: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chevrolet_Pick_Up_Sachs_Franken_Classic_2018_Buchert_Senertec_P5201169.jpg
+- БМВ 6: Bull-Doser at English Wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:BMW_5-Series_E39_Sedan_(Toronto_Spring_%2712_Classic_Car_Auction).jpg
+- Тесла 6: WrS.tm.pl, CC0, https://commons.wikimedia.org/wiki/File:2022.07.19_Fully_electric_car_Tesla_Model_3_Dual_motor_in_Tomasz%C3%B3w_Mazowiecki,_Poland_(1).jpg
+- Мустанг 7: Crisco 1492, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_(Gen_1),_Blenheim_Classics_Auto_Show,_Blenheim,_Ontario,_2025-06-21_02.jpg
+- Феррари 7: 35mmMan, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Ferrari_308_Classic_%26_Sports_Car_Show_2016.jpg
+- Мерседес 300SL 7: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes_Benz_300_SL_Roadster_Sachs_Franken_Classic_2018_5201204.jpg
+- Ситроен 2CV 7: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_2_CV,_Bj._1956_(2014-06-15_Sp).JPG
+- Джип 7: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Jeep_Off_Road_Course_(5434854271).jpg
+- Пикап 7: TTTNIS, CC0, https://commons.wikimedia.org/wiki/File:1964_Mazda_K360.jpg
+- БМВ 7: tonylanciabeta, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:London_Classic_Car_Show_Olympia_2020_BMW_Club.jpg
+- Тесла 7: Phillip Pessar, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_Showroom_Dadeland_Mall,_27_November_2023_-_Red_car.jpg
+- Мустанг 8: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_Oldtimertreffen_Ebern_2019_6200778.jpg
+- Феррари 8: LN9267, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ferrari_California_Sports_Car_WORKOUT_19-12-2022.jpg
+- Мерседес 300SL 8: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes_Benz_300_SL_Roadster_Sachs_Franken_Classic_2018_P5200832.jpg
+- Ситроен 2CV 8: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_2_CV_Dolly,_Bj._1987_(Foto_Sp_2016-06-05).JPG
+- Джип 8: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Jeep_Off_Road_Course_(5435465234).jpg
+- Пикап 8: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:International_Harvester_S-112_Gleisenau_2018_P8110592.jpg
+- БМВ 8: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_BMW_Touring_2002_in_the_Classic_Car_Boot_Sale_-_geograph.org.uk_-_4176316.jpg
+- Тесла 8: Steve Jurvetson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Can_I_sit_on_the_car%3F.jpg
+- Мустанг 9: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_Oldtimertreffen_Ebern_2019_6200362.jpg
+- Феррари 9: Yanko Malinov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LaFerrari_front.jpg
+- Мерседес 300SL 9: Hydro, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes_300_SL_Cabrio.jpg
+- Ситроен 2CV 9: Achim Raschka (talk), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:13-03-17_Liblar_Ville_Express_2CV_02.JPG
+- Джип 9: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Jeep_Off_Road_Course_(5435464506).jpg
+- Пикап 9: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:San_Diego_(California,_USA),_San_Diego_Avenue,_Dodge_Hot_Rod_--_2012_--_5345.jpg
+- БМВ 9: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_1997_BMW_Z3_in_the_Hedingham_Castle_Classic_and_Vintage_Car_Show_-_geograph.org.uk_-_6243084.jpg
+- Тесла 9: Phillip Pessar, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_Showroom_Dadeland_Mall,_27_November_2023_-_Two_cars.jpg
+- Мустанг 10: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_Leimershof_-20190907-RM-170846.jpg
+- Феррари 10: 35mmMan, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Ferrari_Dino_246_GTS_Classic_%26_Sports_Car_Show_2016.jpg
+- Мерседес 300SL 10: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SL,_TC_24,_Essen_(TCE42870-RR).jpg
+- Ситроен 2CV 10: Berthold Werner, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Citroen_2_CV_A_BW_2016-09-03_15-43-42.jpg
+- Джип 10: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Jeep_Off_Road_Course_(5435465610).jpg
+- Пикап 10: dave_7, CC BY 2.0, https://commons.wikimedia.org/wiki/File:GMC_Sierra_Classic_pickup_truck.jpg
+- БМВ 10: Airwolfhound from Hertfordshire, UK, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:BMW_-_Shuttleworth_Classic_Car_Show_2017_(33432872840).jpg
