@@ -300,3 +300,103 @@
 - Слон: Byrdyak, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Elephant_running.jpg
 - Лиса: Alahamali70, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Arabian_red_fox_in_kuwait_desert.jpg
 - Медведь: Malene Thyssen, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Brown_bear_(Ursus_arctos_arctos)_running.jpg
+- Кот: Alvesgaspar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cat_March_2010-1a.jpg
+- Лошадь: Jim Linwood, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_Running_Horse_Pub,_Leatherhead_-_Surrey.jpg
+- Пингвины: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_penguin,_Cape_Town_(_1050598).jpg
+- Дельфин: Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg
+- Ёж: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Erinaceus_roumanicus_2020_G2.jpg
+- Фламинго: Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:017_Greater_flamingo_drinking_in_the_Camargue_Photo_by_Giles_Laurent.jpg
+- Слон 2: Tisha Mukherjee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_06.jpg
+- Лиса 2: Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_Fox_drinking_from_a_lake_in_Gennevilliers,_France.jpg
+- Медведь 2: Francis C. Franklin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:European_Brown_Bear.jpg
+- Кот 2: Νικόλαος Κυριακάκης, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Face_of_a_female_domestic_cat.jpg
+- Лошадь 2: Gerda Arendt, CC0, https://commons.wikimedia.org/wiki/File:Small_checkered_horse_running,_Ehrenbach.jpg
+- Пингвины 2: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20200815_Figura_pingwina_w_centrum_Do%C5%82%C3%B3w_Biskupich_1015_0976.jpg
+- Дельфин 2: NASA, Public domain, https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg
+- Ёж 2: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fruit_Hedgehog_Gourd_Mawphanlur_Oct24_A7CR_04361.jpg
+- Фламинго 2: Julian Lupyan, CC0, https://commons.wikimedia.org/wiki/File:Reflection_of_the_Flamingo_Hotel_in_front_of_the_Bellagio.jpg
+- Слон 3: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Indian_elephant_rider_in_Amer_Fort,_India.jpg
+- Лиса 3: Chuck Homler, Focus On Wildlife, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Fox_Portrait.png
+- Медведь 3: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_female_1.jpg
+- Кот 3: Alvesgaspar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cat_December_2009-1.jpg
+- Лошадь 3: Stuart Logan, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Running_Horse_-_geograph.org.uk_-_3656986.jpg
+- Пингвины 3: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Prag,_Museum_Kampa_--_2019_--_6715.jpg
+- Дельфин 3: U.S. Navy photo by Photographer's Mate 1st Class Brien Aho., Public domain, https://commons.wikimedia.org/wiki/File:NMMP_dolphin_with_locator.jpeg
+- Ёж 3: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_3.JPG
+- Фламинго 3: Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:001_Greater_flamingo_in_flight_in_the_Camargue_Photo_by_Giles_Laurent.jpg
+- Слон 4: Byrdyak, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_elephant_in_dirt.jpg
+- Лиса 4: BirderSajan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_with_Juvenile.jpg
+- Медведь 4: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%C3%84ht%C3%A4rin_karhut_5.jpg
+- Кот 4: JLPC, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Chat_au_collier_FR_2014.jpg
+- Лошадь 4: Colin Smith, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mickleham_-_Running_Horse_-_geograph.org.uk_-_5253835.jpg
+- Пингвины 4: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_penguin,_Cape_Town_(P1050585).jpg
+- Дельфин 4: Quartl, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dolphins_jumping_qtl1.jpg
+- Ёж 4: Rhododendrites, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hedgehog_gall_wasp_(53109).jpg
+- Фламинго 4: El Golli Mohamed, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flamants_%C3%A0_Thyna_(Sfax).jpg
+- Слон 5: Chuck Ayoub, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Elephant%27s_Trunk_Nebula,_IC_1396A.png
+- Лиса 5: Rhododendrites, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_fox_kits_playing_Bombay_Hook_(36455).jpg
+- Медведь 5: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%C3%84ht%C3%A4rin_karhut_13.jpg
+- Кот 5: Von.grzanka, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg
+- Лошадь 5: Colin Smith, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Leatherhead_-_The_Running_Horse_-_geograph.org.uk_-_5263327.jpg
+- Пингвины 5: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wikimania_2018,_Cape_Town_(_1050603).jpg
+- Дельфин 5: Peter Asprey, http://www.peter-asprey.com/, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bottlenose_dolphin_with_young.JPG
+- Ёж 5: Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cirsium_echinus_-_Hedgehog_thistle_05.jpg
+- Фламинго 5: Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:003_Greater_flamingo_close-up_in_the_Camargue_Photo_by_Giles_Laurent.jpg
+- Слон 6: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana)_2.jpg
+- Лиса 6: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_fox_(Vulpes_vulpes_crucigera)_Skalnate_Pleso_2.jpg
+- Медведь 6: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_adult_female_head.jpg
+- Кот 6: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kot_na_ulicy_Obozowej_w_Krakowie,_20220214_1200_4283.jpg
+- Лошадь 6: Colin Smith, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Leatherhead_-_The_Running_Horse_-_geograph.org.uk_-_8155729.jpg
+- Пингвины 6: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Boulders_Beach,_Cape_Town_(_1050600).jpg
+- Дельфин 6: Akkbula, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wild_jumping_dolphin.jpg
+- Ёж 6: Bernard Gagnon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Strawberry_Hedgehog_Cactus.jpg
+- Фламинго 6: El Golli Mohamed, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flamant_rose_Thyna009.jpg
+- Слон 7: Tisha Mukherjee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_04.jpg
+- Лиса 7: Ken Billington, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(4).jpg
+- Медведь 7: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_14_months_2.jpg
+- Кот 7: Terragio67, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Calico_cat,_-_Assisi,_Italy.jpg
+- Лошадь 7: Beersrobert000, CC0, https://commons.wikimedia.org/wiki/File:Horse_running.jpg
+- Пингвины 7: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Prag,_Museum_Kampa_--_2019_--_6716.jpg
+- Дельфин 7: Joe Lewis, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jumping_dolphin_at_Farglory_Ocean_Park_20080710.jpg
+- Ёж 7: Calle Eklund/V-wolf, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_in_Avesta_07.jpg
+- Фламинго 7: Kentsem, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flamingo_bird_statue.jpg
+- Слон 8: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_elephant_(Loxodonta_africana)_3.jpg
+- Лиса 8: Artemy Voikhansky, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_fox_at_Gamla.jpg
+- Медведь 8: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_female_5.jpg
+- Кот 8: Augustus Binu : flickr, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Domestic_Cat_Face_Shot.jpg
+- Лошадь 8: MartynDavies, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Running_Horse_Public_House.JPG
+- Пингвины 8: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yellow_penguins_in_Prague_05.jpg
+- Дельфин 8: Pagemoral, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dolphin_jump_at_Okichan_Theater_20080903.jpg
+- Ёж 8: Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cirsium_echinus_-_Kirpi_Kangal%C4%B1,_Giresun_2017-07-07_01-1.jpg
+- Фламинго 8: Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:002_Greater_flamingo_taking_off_in_the_Camargue_Photo_by_Giles_Laurent.jpg
+- Слон 9: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Elefante_africano_de_sabana_(Loxodonta_africana),_parque_nacional_Kruger,_Sud%C3%A1frica,_2018-07-25,_DD_06.jpg
+- Лиса 9: El Golli Mohamed, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Renard_roux_Ichkeul.jpg
+- Медведь 9: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_cub_14_months.jpg
+- Кот 9: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg
+- Лошадь 9: Robert Eva, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Running_Horse_sign,_Leatherhead_-_geograph.org.uk_-_5464113.jpg
+- Пингвины 9: Bernard Gagnon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_penguin_at_Boulders_Beach_01.jpg
+- Дельфин 9: Darakshanehaluddin, CC0, https://commons.wikimedia.org/wiki/File:Dolphin_jumping_pose.jpg
+- Ёж 9: Holger Krisp, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Eiszitterpilz_Pseudohydnum_gelatinosum.jpg
+- Фламинго 9: Acroterion, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flamingo_Visitor_Center_FL1.jpg
+- Слон 10: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Camp_Elephant_Sitting_River_Mudumalai_Mar21_A7C_00358.jpg
+- Лиса 10: Manojkiri photography, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_4.jpg
+- Медведь 10: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_female_3.jpg
+- Кот 10: Alvesgaspar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cat_August_2010-3.jpg
+- Лошадь 10: Dr Neil Clifton, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Alresford,_Hampshire,_The_%27Running_Horse%27_-_geograph.org.uk_-_2952773.jpg
+- Пингвины 10: Christian Mehlführer, User:Chmehl, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Yellow-eyed_Penguin_crying_MC.jpg
+- Дельфин 10: spud murphy from Sydney, Australia, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Solo_Dolphin_Jump_2_(623992415).jpg
+- Ёж 10: Nevit Dilmen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2008_Hedgehog_1020932.jpg
+- Фламинго 10: Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg
+- Слон 11: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Camp_Elephant_Front_Standing_River_Mudumalai_Mar21_A7C_00404.jpg
+- Лиса 11: Manojkiri photography, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_5.jpg
+- Медведь 11: Clément Bardot, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ours_brun,_Ursus_arctos.jpg
+- Кот 11: Kızıl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tabby_cat%E2%80%93IMG_6135_02.jpg
+- Лошадь 11: Robert Eva, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Running_Horse,_Bridge_St,_Leatherhead_-_geograph.org.uk_-_5464111.jpg
+- Пингвины 11: Bernard Gagnon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_penguin_at_Boulders_Beach_02.jpg
+- Дельфин 11: Hobbyfotowiki, CC0, https://commons.wikimedia.org/wiki/File:Atlantic_spotted_dolphin_(Stenella_frontalis),_La_Palma,_Canary_Islands.jpg
+- Ёж 11: Calle Eklund/V-wolf, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_in_Avesta_04.jpg
+- Фламинго 11: Rohit Sharma, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Several_flamingos_at_T_S_Chanakya,_Navi_Mumbai_(March,24).jpg
+- Слон 12: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Camp_Elephant_Sitting_TrunkOntusk_River_Mudumalai_Mar21_A7C_00392.jpg
+- Лиса 12: Manojkiri photography, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_9.jpg
+- Медведь 12: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_mother_and_cub.jpg
+- Кот 12: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Cat_in_Piran,_Slovenia,_20240504_1600_8594.jpg
