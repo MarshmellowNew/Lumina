@@ -1,0 +1,102 @@
+# Авторы фотографий (Wikimedia Commons)
+
+- Тюльпаны: Harke, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Fr%C3%BChlingsallee_Tulpenbl%C3%BCte_2010_(1).jpg
+- Подсолнух: PierreSelim, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sunflower_-_Toulouse_-_2012-09-06.jpg
+- Сирень: Margaretha Roosenboom, Public domain, https://commons.wikimedia.org/wiki/File:Margaretha_Roosenboom_Roses,_Lilacs_and_White_Blossom_Branches_n.d.jpg
+- Анемона: Dominicus Johannes Bergsma, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bosanemoon_(Anemone_nemorosa)_(d.j.b.).jpg
+- Тюльпаны 2: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2025_on_Yelagin_Island_20.jpg
+- Подсолнух 2: Sixflashphoto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Slate_Run_-_Sunflower_2.jpg
+- Сирень 2: Stiller Beobachter from Ansbach, Germany, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lilac_blossom_-_Flickr_-_Stiller_Beobachter.jpg
+- Анемона 2: El Grafo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anemone_pulsatilla_subsp._grandis_%C3%96BG_Bayreuth.jpg
+- Тюльпаны 3: John O'Neill, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tulipa_suaveolens_floriade_to_Canberra.jpg
+- Подсолнух 3: George Chernilevsky, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_head_2026_G1.jpg
+- Сирень 3: Paradise Chronicle, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opening_blossom_of_Iris_%27Lilac_Treat%27_in_the_Merian_Gardens.jpg
+- Анемона 3: Dominicus Johannes Bergsma, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_tomentosa_%27Albadura%27_01.JPG
+- Тюльпаны 4: Alexey V. Kurochkin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_cultivar_%27Banja_Luka%27_Moscow_Oblast,_Russia,_21_May_2022_(IMGP1191a2).jpg
+- Подсолнух 4: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Sunflower_head_2015_G1.jpg
+- Сирень 4: Jennifer Petrie, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Beautiful_Lilac_Blossom_at_Birnieknowes_-_geograph.org.uk_-_8314510.jpg
+- Анемона 4: Dominicus Johannes Bergsma, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bosanemoon_(Anemone_nemorosa)_18-03-2024_(d.j.b.).jpg
+- Тюльпаны 5: Acabashi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_and_white_tulip_at_Myddelton_House,_Enfield,_London.jpg
+- Подсолнух 5: A-wiki-guest-user, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_in_Sri_Lanka.jpg
+- Сирень 5: Sergey Kutuzov, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Lilac_in_blossom._-_panoramio.jpg
+- Анемона 5: Agnes Monkelbaan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bloem_van_Anemone_%27Honorine_Jobert%27._29-08-2023._(actm.)_02.jpg
+- Тюльпаны 6: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2022_on_Yelagin_Island_44.jpg
+- Подсолнух 6: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Sunflower_head_2015_G4.jpg
+- Сирень 6: Norbert Nagel, Mörfelden-Walldorf, Germany, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lilac_blossom_Fliederbl%C3%BCte_Syringa_vulgaris_04.jpg
+- Анемона 6: Robert Flogaus-Faust, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Anemone_ranunculoides_RF.jpg
+- Тюльпаны 7: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2025_on_Yelagin_Island_19.jpg
+- Подсолнух 7: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Sunflower_head_2015_G3.jpg
+- Сирень 7: Norbert Nagel, Mörfelden-Walldorf, Germany, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lilac_blossom_Fliederbl%C3%BCte_Syringa_vulgaris_02.jpg
+- Анемона 7: Robert Flogaus-Faust, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Anemone_nemorosa_2_RF.jpg
+- Тюльпаны 8: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2025_on_Yelagin_Island_21.jpg
+- Подсолнух 8: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Weddern,_Sonnenblumen_--_2026_--_2005.jpg
+- Сирень 8: Norbert Nagel, Mörfelden-Walldorf, Germany, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lilac_blossom_Fliederbl%C3%BCte_Syringa_vulgaris_03.jpg
+- Анемона 8: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anemone_coronaria_focus_stack-20220320-RM-144602.jpg
+- Тюльпаны 9: Mister rf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Small_yellow_tulip.jpg
+- Подсолнух 9: Ввласенко, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sunflower_with_bumblebee.jpg
+- Сирень 9: WildernessWanderings, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bee_Upon_Lilac_Blossoms.jpg
+- Анемона 9: Petro Stelte, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anemone-Sitia-Crete-Greece.jpg
+- Тюльпаны 10: Zachi Evenor and MathKnight, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Tulip_agenensis_ZE.jpg
+- Подсолнух 10: Adarsh Patel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_(Helianthus_annuus)_D35_5966_01.jpg
+- Сирень 10: Norbert Nagel, Mörfelden-Walldorf, Germany, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lilac_blossom_Fliederbl%C3%BCte_Syringa_vulgaris_05.jpg
+- Анемона 10: Kor!An (Андрей Корзун), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_sylvestris_cv._02.jpg
+- Тюльпаны 11: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2025_on_Yelagin_Island_17.jpg
+- Подсолнух 11: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Sunflower_head_2015_G2.jpg
+- Сирень 11: rheins, CC BY 3.0, https://commons.wikimedia.org/wiki/File:%E4%B8%81%E9%A6%99%E8%8A%B1%E5%BC%80_-_Lilac_Blossom_-_2012.04_-_panoramio.jpg
+- Анемона 11: Gzen92, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:An%C3%A9mone_sylvie_(Anemone_nemorosa)_(1).jpg
+- Тюльпаны 12: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2025_on_Yelagin_Island_16.jpg
+- Подсолнух 12: PierreSelim, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sunflower_-_Toulouse_-_2012-09-07.jpg
+- Сирень 12: rheins, CC BY 3.0, https://commons.wikimedia.org/wiki/File:%E6%BD%AD%E6%9F%98%E5%AF%BA%E7%9A%84%E7%B4%AB%E4%B8%81%E9%A6%99_-_Lilac_Blossom_-_2012.04_-_panoramio.jpg
+- Анемона 12: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pale_pink_anemone_in_Munich_04.jpg
+- Тюльпаны 13: Mister rf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:01_Small_red_tulip.jpg
+- Подсолнух 13: Shishirdasika, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_perumathura.jpg
+- Сирень 13: Norbert Nagel, Mörfelden-Walldorf, Germany, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lilac_blossom_Fliederbl%C3%BCte_Syringa_vulgaris_01.jpg
+- Анемона 13: Dominicus Johannes Bergsma, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ontluikende_bloemknop_van_een_Anemone_%27Eugenie%27._30-08-2020_(d.j.b.)_02.jpg
+- Тюльпаны 14: 26D, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_tulip_in_the_Tashkent_Botanical_Garden.jpg
+- Подсолнух 14: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_in_the_evening_light_01.jpg
+- Сирень 14: Christiaan van Pol, Public domain, https://commons.wikimedia.org/wiki/File:Christiaen_van_Pol_-_Lilac_Blossoms_Cat713.jpg
+- Анемона 14: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pale_pink_anemone_in_Munich_01.jpg
+- Тюльпаны 15: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Bunch_tulip_Paris_2011.jpg
+- Подсолнух 15: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Sunflower_head_2011_G1.jpg
+- Сирень 15: Marc Schloesser, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Lilac_(255720209).jpeg
+- Анемона 15: Dominicus Johannes Bergsma, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_%27Eugenie%27_02.JPG
+- Тюльпаны 16: Terragio67, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Purple_tulip_-_Emilia_Romagna,_Italy_(March_2023).jpg
+- Подсолнух 16: E bailey, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Common_sunflower,_Truckee,_CA_Oct_2025.jpg
+- Сирень 16: Craig W. Englund, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:William_Henry_Hunt,_Bird%27s_Nest_and_Lilac_Blossom,_c._1850-55.jpg
+- Анемона 16: Pierre-Jacques DESPA, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anemone_nemorosa_close_up.jpg
+- Тюльпаны 17: This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tulip_garden_in_Istanbul.JPG
+- Подсолнух 17: Pudelek, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sunflower_2007.JPG
+- Сирень 17: James Mann from Moncton, New Brunswick, Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Our_Lilac_Trees_Are_Blossoming_(8448325836).jpg
+- Анемона 17: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Balkan_Windr%C3%B6schen_(Anemone_blanda)-20230407-RM-124525.jpg
+- Тюльпаны 18: Mister rf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:02_Small_red_tulip.jpg
+- Подсолнух 18: Petar Milošević, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sunflower_fields_in_%C5%A0umadija.jpg
+- Сирень 18: Mygeorgianguide, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lilac_flowers_blossom.jpg
+- Анемона 18: Dominicus Johannes Bergsma, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_tomentosa_%27Albadura%27_02.JPG
+- Тюльпаны 19: Kor!An (Андрей Корзун), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tulip_cv._34.JPG
+- Подсолнух 19: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_in_the_evening_light_03.jpg
+- Сирень 19: Boris Arakcheev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Boris_Arakcheev_2010_Persian_lilac_blossomed_54_x_77_cm_oil_on_cardboard.jpg
+- Анемона 19: Robert Flogaus-Faust, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Anemone_halleri_RF.jpg
+- Тюльпаны 20: JLPC, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tulipes_FR_2010.jpg
+- Подсолнух 20: Armenak Margarian, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_Armenia.jpg
+- Сирень 20: James Mann from Moncton, New Brunswick, Canada, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Lilac_Rhododendrons_(8202285203).jpg
+- Анемона 20: Hans Hillewaert, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_nemorosa_(flower).jpg
+- Тюльпаны 21: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2017_on_Yelagin_Island15.jpg
+- Подсолнух 21: böhringer friedrich, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Sonnenblume_Helianthus_1.JPG
+- Сирень 21: James Mann from Moncton, New Brunswick, Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lilac_Rhododendron_Blossoming_(8402382725).jpg
+- Анемона 21: Robert Flogaus-Faust, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Anemone_halleri_2_RF.jpg
+- Тюльпаны 22: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2017_on_Yelagin_Island11.jpg
+- Подсолнух 22: Basotxerri, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arkaia_-_Girasoles_-BT-_04.jpg
+- Анемона 22: Dominicus Johannes Bergsma, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_%27Honorine_Jobert%27.JPG
+- Тюльпаны 23: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_festival_2017_on_Yelagin_Island10.jpg
+- Подсолнух 23: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_with_seeds_02.jpg
+- Анемона 23: Kor!An (Андрей Корзун), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_sylvestris_cv._03.jpg
+- Тюльпаны 24: Екатерина Борисова, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82._%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD%D1%8B_10.jpg
+- Подсолнух 24: Pudelek (Marcin Szala), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sunflower_from_Silesia.JPG
+- Анемона 24: Dominicus Johannes Bergsma, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_hybrida_%27Ouverture%27.JPG
+- Тюльпаны 25: Benjamin D. Esham (bdesham), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pink_tulip_flower.jpg
+- Подсолнух 25: ADARSHluck, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_(Helianthus)_March_2019._DSC_0067_01.jpg
+- Анемона 25: JLPC, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:An%C3%A9mone_FR2_2013.jpg
+- Тюльпаны 26: Kor!An (Андрей Корзун), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tulip_lily-flowered_cv._107.JPG
+- Подсолнух 26: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Parakeet_Sunflower_IIT_Mandi_Himachal_Jun20_D72_16045.jpg
+- Анемона 26: Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anemone_03.jpg
+- Тюльпаны 27: Alexey V. Kurochkin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_cultivar_%27Banja_Luka%27_15_May_2022_(IMGP1135p).jpg
