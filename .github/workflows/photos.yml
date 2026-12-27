@@ -1,0 +1,32 @@
+name: Скачать картинки
+on:
+  push:                 # запускается сам после обычной загрузки файлов
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: photos         # второй запуск ждёт, пока закончится первый
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow
+      - name: Настроить git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Скачать и сохранить
+        run: python tools/fetch_photos.py
+        env:
+          PER: '200'          # картинок в каждой из 8 тем
+          CHECKPOINT: '100'   # каждые 100 штук — коммит, чтобы ничего не пропало
+          GH_TOKEN: ${{ github.token }}

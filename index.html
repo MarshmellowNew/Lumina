@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#050505">
+<title>Lumina Jigsaw</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg"></div>
+<canvas id="board"></canvas>
+
+<header class="hud" id="bar">
+  <button id="newGame" class="round" title="Меню" aria-label="Меню" data-icon="home"></button>
+  <div class="mid">
+    <div class="progress"><div class="fill"></div><i class="pstar" style="left:33%" data-icon="star"></i><i class="pstar" style="left:66%" data-icon="star"></i><i class="pstar" style="left:100%" data-icon="star"></i><b id="pct">0%</b></div>
+    <div class="badges"><span><i data-icon="clock"></i><b id="time">00:00</b></span><span><i data-icon="moves"></i><b id="moves">0</b></span></div>
+  </div>
+  <button id="fit" class="round" title="Показать всё поле" aria-label="Показать всё поле" data-icon="fit"></button>
+  <button id="gear" class="round" title="Настройки" aria-label="Настройки" data-icon="gear"></button>
+</header>
+
+<section class="panel" id="settings" hidden>
+  <label class="opt"><span><b>Стенки поля</b><small>Не дают утащить деталь за край</small></span><input type="checkbox" id="walls"><i></i></label>
+  <label class="opt"><span><b>Звуки</b><small>Щелчки и звон при сборке</small></span><input type="checkbox" id="sound"><i></i></label>
+</section>
+
+<canvas id="mini" title="Показать картину целиком"></canvas>
+
+<footer class="panel" id="trayPanel">
+  <div class="sorts">
+    <button data-sort="random">Куча</button>
+    <button data-sort="edges">Сначала края</button>
+    <button data-sort="color">По цвету</button>
+    <span class="grow"></span>
+    <button id="trayLess" title="Меньше рядов" aria-label="Меньше рядов" data-icon="down"></button>
+    <button id="trayMore" title="Больше рядов" aria-label="Больше рядов" data-icon="up"></button>
+  </div>
+  <div class="row">
+    <div id="tray"></div>
+  </div>
+</footer>
+
+<dialog id="menu" data-screen="home">
+  <section class="s-home">
+    <h1 class="logo"><span>L</span><span>u</span><span>m</span><span>i</span><span>n</span><span>a</span></h1>
+    <p class="tag">Собирай, выкладывай, вышивай</p>
+    <div id="continue"></div>
+    <label class="card c-puzzle"><input type="radio" name="mode" value="puzzle" checked><span class="art" data-icon="puzzle"></span><span class="info"><b>Пазл</b><small>Настоящие формы и магнит</small><em class="saved" hidden></em></span><span class="go" data-icon="play"></span></label>
+    <label class="card c-diamond"><input type="radio" name="mode" value="diamond"><span class="art" data-icon="gem"></span><span class="info"><b>Алмазная мозаика</b><small>Стилус, насадки и липучка</small><em class="saved" hidden></em></span><span class="go" data-icon="play"></span></label>
+    <label class="card c-stitch"><input type="radio" name="mode" value="stitch"><span class="art" data-icon="stitch"></span><span class="info"><b>Вышивка</b><small>Крестики по схеме</small><em class="saved" hidden></em></span><span class="go" data-icon="play"></span></label>
+    <button id="worksBtn" class="big alt"><i data-icon="folder"></i>Мои работы <b id="worksCount"></b></button>
+    <button id="awardsBtn" class="big gold"><i data-icon="trophy"></i>Награды <b id="awardCount"></b><i data-icon="star" class="y"></i><b id="starCount"></b></button>
+  </section>
+  <section class="s-works">
+    <div class="top"><button id="worksBack" class="round" title="Назад" aria-label="Назад" data-icon="back"></button><h2>Мои работы</h2></div>
+    <p id="noWorks" class="tag">Здесь будут ваши работы по своим фото</p>
+    <div id="works"></div>
+    <h3>Резервная копия</h3>
+    <div class="backup">
+      <button id="exportBtn" class="tool">Скачать</button>
+      <label class="tool">Восстановить<input type="file" id="importFile" accept=".json,application/json" hidden></label>
+    </div>
+    <small id="backupNote"></small>
+  </section>
+  <section class="s-awards">
+    <div class="top"><button id="awardsBack" class="round" title="Назад" aria-label="Назад" data-icon="back"></button><h2>Награды</h2></div>
+    <ul id="awardList"></ul>
+  </section>
+  <section class="s-setup">
+    <div class="top"><button id="back" class="round" title="Назад" aria-label="Назад" data-icon="back"></button><h2 id="setupTitle">Выбери уровень</h2></div>
+    <div id="cats"></div>
+    <div id="gallery"></div>
+    <small id="lockNote" class="note"></small>
+    <div id="levelInfo" aria-live="polite"></div>
+    <div class="actions">
+      <button id="start" class="big"><i data-icon="play"></i><span>Играть</span></button>
+      <button id="ownBtn" class="big alt"><i data-icon="plus"></i>Своё фото</button>
+    </div>
+  </section>
+  <section class="s-custom">
+    <div class="top"><button id="customBack" class="round" title="Назад" aria-label="Назад" data-icon="back"></button><h2>Своё фото</h2></div>
+    <label class="upload"><img id="ownPreview" alt="" hidden><span><i data-icon="plus"></i><b id="uploadName">Выбрать фото</b></span><input type="file" id="file" accept="image/*" hidden></label>
+    <div data-for="puzzle">
+      <h3>Количество деталей</h3>
+      <p class="hint">Чем больше число, тем мельче детали и дольше сборка.</p>
+      <div class="seg four"><label><input type="radio" name="count" value="25"><span><b>Легко</b><small>25</small><span class="stars"><i data-icon="star"></i></span></span></label><label><input type="radio" name="count" value="50" checked><span><b>Норма</b><small>50</small><span class="stars"><i data-icon="star"></i><i data-icon="star"></i></span></span></label><label><input type="radio" name="count" value="100"><span><b>Трудно</b><small>100</small><span class="stars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></span></span></label><label><input type="radio" name="count" value="250"><span><b>Эксперт</b><small>250</small><span class="stars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></span></span></label></div>
+      <label class="opt"><span><b>Хитрые формы</b><small>Ушки и впадины неровные, бывают двойные. Подобрать на глаз труднее. Не сочетается с двойниками.</small></span><input type="checkbox" id="complex"><i></i></label>
+      <label class="opt"><span><b>Двойники</b><small>Много деталей одинаковой формы: ориентироваться придётся по рисунку.</small></span><input type="checkbox" id="twins"><i></i></label>
+      <label class="opt"><span><b>Поворот деталей</b><small>Детали лежат повёрнутыми. Выложи деталь на поле и нажми на неё — она повернётся на четверть.</small></span><input type="checkbox" id="rotate"><i></i></label>
+    </div>
+    <div data-for="diamond stitch" hidden>
+      <h3>Размер схемы</h3>
+      <p class="hint">Сколько клеток по длинной стороне. Больше клеток — подробнее картинка и дольше работа.</p>
+      <div class="seg "><label><input type="radio" name="size" value="40"><span><b>Мини</b><small>40</small><span class="stars"><i data-icon="star"></i></span></span></label><label><input type="radio" name="size" value="60" checked><span><b>Средний</b><small>60</small><span class="stars"><i data-icon="star"></i><i data-icon="star"></i></span></span></label><label><input type="radio" name="size" value="90"><span><b>Большой</b><small>90</small><span class="stars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></span></span></label></div>
+      <h3>Цветов</h3>
+      <p class="hint">Сколько оттенков будет в схеме. Мало — проще искать цвет, много — ближе к фото.</p>
+      <div class="seg "><label><input type="radio" name="colors" value="10"><span><b>Просто</b><small>10</small><span class="stars"><i data-icon="star"></i></span></span></label><label><input type="radio" name="colors" value="18" checked><span><b>Норма</b><small>18</small><span class="stars"><i data-icon="star"></i><i data-icon="star"></i></span></span></label><label><input type="radio" name="colors" value="30"><span><b>Палитра</b><small>30</small><span class="stars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></span></span></label></div>
+    </div>
+    <div data-for="stitch" hidden>
+      <label class="opt"><span><b>Контуры стежками</b><small>Прямые линии по границам цветов: их нужно прошить вдобавок к крестикам.</small></span><input type="checkbox" id="outline" checked><i></i></label>
+    </div>
+    <div class="actions">
+      <button id="startOwn" class="big" disabled><i data-icon="play"></i>Начать</button>
+    </div>
+  </section>
+</dialog>
+
+<dialog id="win">
+  <canvas id="confetti"></canvas>
+  <div class="panel box">
+    <div class="cup" data-icon="trophy"></div>
+    <div class="winstars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></div>
+    <h1>Победа!</h1>
+    <p id="winText"></p>
+    <p id="reward"></p>
+    <button id="winNew" class="big">В меню</button>
+    <button id="winClose" class="big alt">Полюбоваться</button>
+  </div>
+</dialog>
+
+<div id="craft" hidden>
+  <canvas id="craftBoard"></canvas>
+  <header class="hud">
+    <button id="cmenu" class="round" title="Меню" aria-label="Меню" data-icon="home"></button>
+    <div class="mid"><div class="progress"><div class="fill"></div><i class="pstar" style="left:33%" data-icon="star"></i><i class="pstar" style="left:66%" data-icon="star"></i><i class="pstar" style="left:100%" data-icon="star"></i><b id="cpct">0%</b></div></div>
+    <button id="cpic" class="round" title="Показать картину целиком" aria-label="Показать картину целиком" data-icon="eye"></button>
+    <button id="cfit" class="round" title="Показать всё поле" aria-label="Показать всё поле" data-icon="fit"></button>
+  </header>
+  <footer class="panel" id="craftTools">
+    <div id="diamondTools">
+      <div class="line"><div id="tips" aria-label="Насадка"></div><button id="dir" class="tool small" title="Ряд вдоль или поперёк" aria-label="Ряд вдоль или поперёк" data-icon="dir"></button></div>
+      <div class="line"><button id="pickUp" class="tool gold"><i data-icon="scoop"></i>Набрать</button><div id="pen" aria-label="Алмазинки на стилусе"></div></div>
+      <div class="line"><div id="wax"><i></i></div><span id="waxPct"></span><button id="newWax" class="tool pink"><i data-icon="wax"></i>Новая</button></div>
+    </div>
+    <div id="stitchTools" class="line">
+      <button data-tool="cross" class="tool"><i data-icon="cross"></i>Крестик</button>
+      <button data-tool="line" class="tool"><i data-icon="line"></i>Линия</button>
+      <button data-tool="hand" class="tool"><i data-icon="hand"></i>Двигать</button>
+    </div>
+    <div id="colors"></div>
+  </footer>
+</div>
+
+<div id="finale" hidden>
+  <canvas id="finCanvas"></canvas>
+  <div class="panel" id="finPanel">
+    <div class="winstars" id="finStars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></div>
+    <h1>Собрано!</h1>
+    <p id="finText"></p>
+    <p id="finReward"></p>
+    <div class="finButtons">
+      <button id="finLook" class="big alt"><i data-icon="eye"></i>Картина</button>
+      <button id="finMenu" class="big">Дальше<i data-icon="play"></i></button>
+    </div>
+  </div>
+</div>
+
+<dialog id="viewer"><img id="viewerImg" alt="Картина целиком"><small id="viewerCredit"></small></dialog>
+<div id="toast" hidden></div>
+<div id="loading" hidden><span data-icon="puzzle"></span><b>Готовлю уровень…</b></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
