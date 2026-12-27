@@ -1300,3 +1300,6 @@
 - Чичен-Ица 17: edenpictures, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Guardian_Serpents_-_Chichen_Itza_2024.jpg
 - Колизей 18: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Colosseum_largeur_Rome_Italy.jpg
 - Тадж-Махал 18: Yann (talk), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_UP,_India.jpg
+- Мачу-Пикчу 18: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_45.JPG
+- Пирамиды Гизы 18: Robster1983 at English Wikipedia, CC0, https://commons.wikimedia.org/wiki/File:Giza-pyramids.JPG
+- Биг-Бен 18: Carlos Delgado, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Big_Ben_-_03.jpg

@@ -16898,5 +16898,44 @@
   "author": "Yann (talk)",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_UP,_India.jpg"
+ },
+ {
+  "name": "Мачу-Пикчу 18",
+  "subject": "Мачу-Пикчу",
+  "cat": "sights",
+  "catName": "Достопримечательности",
+  "url": "photos/sights/18326072e656.webp",
+  "thumb": "photos/sights/18326072e656.s.webp",
+  "shape": "wide",
+  "title": "File:Machu Picchu, Perú, 2015-07-30, DD 45.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_45.JPG"
+ },
+ {
+  "name": "Пирамиды Гизы 18",
+  "subject": "Пирамиды Гизы",
+  "cat": "sights",
+  "catName": "Достопримечательности",
+  "url": "photos/sights/ea02d6f6a43a.webp",
+  "thumb": "photos/sights/ea02d6f6a43a.s.webp",
+  "shape": "wide",
+  "title": "File:Giza-pyramids.JPG",
+  "author": "Robster1983 at English Wikipedia",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Giza-pyramids.JPG"
+ },
+ {
+  "name": "Биг-Бен 18",
+  "subject": "Биг-Бен",
+  "cat": "sights",
+  "catName": "Достопримечательности",
+  "url": "photos/sights/860eb33b81fe.webp",
+  "thumb": "photos/sights/860eb33b81fe.s.webp",
+  "shape": "tall",
+  "title": "File:Big Ben - 03.jpg",
+  "author": "Carlos Delgado",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Big_Ben_-_03.jpg"
  }
 ]
