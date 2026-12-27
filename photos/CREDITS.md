@@ -600,3 +600,103 @@
 - Джип 10: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Jeep_Off_Road_Course_(5435465610).jpg
 - Пикап 10: dave_7, CC BY 2.0, https://commons.wikimedia.org/wiki/File:GMC_Sierra_Classic_pickup_truck.jpg
 - БМВ 10: Airwolfhound from Hertfordshire, UK, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:BMW_-_Shuttleworth_Classic_Car_Show_2017_(33432872840).jpg
+- Тесла 10: WrS.tm.pl, Public domain, https://commons.wikimedia.org/wiki/File:Tesla_3_charging_at_the_electric_car_charging_station_in_Tomasz%C3%B3w_Mazowiecki,_Ko%C5%9Bciuszki_11_Square._October_24,_2024.jpg
+- Мустанг 11: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_Oldtimertreffen_Ebern_2019_6200252.jpg
+- Феррари 11: Thesupermat, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bonhams_-_The_Paris_Sale_2012_-_Ferrari_250GT_Berlinetta_-_1957_-_016.jpg
+- Мерседес 300SL 11: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:W%C3%BCrgauer_Bergrennen_2022_Daimler_Benz_300_SL-20220911-RM-114041.jpg
+- Ситроен 2CV 11: Berthold Werner, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Citroen_2_CV_A_BW_2016-09-03_15-41-08.jpg
+- Джип 11: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:The_Jeep_Off_Road_(5435464114).jpg
+- Пикап 11: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_1951_Chevrolet_3100_pickup_truck_in_the_Hedingham_Castle_Classic_and_Vintage_Car_Show_-_geograph.org.uk_-_6243062.jpg
+- БМВ 11: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_Veritas_RS_(1947)_Classic-Days_2022_DSC_0261.jpg
+- Тесла 11: Masahiko OHKUBO, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_Supercharger,_Mikage,_Kobe_2022-03-11.jpg
+- Мустанг 12: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Leimershof_7._US-Car-Treffen_1968_Ford_Mustang-20230909-RM-163440.jpg
+- Феррари 12: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191418_A.jpg
+- Мерседес 300SL 12: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:W%C3%BCrgauer_Bergrennen_2022_Daimler_Benz_300_SL-20220911-RM-114102.jpg
+- Ситроен 2CV 12: Berthold Werner, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Citroen_2_CV_A_BW_2016-09-03_15-00-09.jpg
+- Джип 12: Bull-Doser, Public domain, https://commons.wikimedia.org/wiki/File:Jeep_YJ.JPG
+- Пикап 12: Michael Barera, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Downtown_West_Allis_Classic_Car_Show_36_(1937_Ford_pickup_truck).jpg
+- БМВ 12: SG2012, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_Isetta_300_(1961)_at_Astley_Park_Classic_Car_Show_2017.jpg
+- Тесла 12: RF Vila, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:TeslaP1070674.jpg
+- Мустанг 13: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_convertible_Oldtimertreffen_Ebern_2019_6200688.jpg
+- Феррари 13: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191253_A.jpg
+- Мерседес 300SL 13: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:W%C3%BCrgauer_Bergrennen_2022_Daimler_Benz_300_SL-20220911-RM-114059.jpg
+- Ситроен 2CV 13: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_2CV_Paul_Pietsch_Classic_2025_DSC_9029.jpg
+- Джип 13: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5434856969).jpg
+- Пикап 13: Michael Barera, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Downtown_West_Allis_Classic_Car_Show_40_(1937_Chevrolet_pickup_truck).jpg
+- БМВ 13: Bull-Doser at English Wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:%2795_BMW_3-Series_Hatchback_(Toronto_Spring_%2712_Classic_Car_Auction).JPG
+- Тесла 13: Larry D. Moore, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Gigafactory_Texas_Building_1_June_2022.jpg
+- Мустанг 14: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Professional_MotorSport_World_Expo_2024,_Cologne_(P1031112).jpg
+- Феррари 14: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191416_A.jpg
+- Мерседес 300SL 14: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz,_Techno-Classica_2018,_Essen_(IMG_9919).jpg
+- Ситроен 2CV 14: Achim Raschka (talk), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:13-03-17_Liblar_Ville_Express_2CV_01.JPG
+- Джип 14: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5434856623).jpg
+- Пикап 14: Michael Barera, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Downtown_West_Allis_Classic_Car_Show_35_(1941_Chevrolet_pickup_truck).jpg
+- БМВ 14: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_BMW_scooter_in_the_Classic_Car_Boot_Sale_-_geograph.org.uk_-_4385407.jpg
+- Тесла 14: TaxiRufddorf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Taxi_ruf_d%C3%BCsseldorf.jpg
+- Мустанг 15: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1287).jpg
+- Феррари 15: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191324.jpg
+- Мерседес 300SL 15: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W198_300_SL_Gullwing_1X7A0196.jpg
+- Ситроен 2CV 15: Spurzem - Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Citroen_2_CV6_Club_Heck_(2007-05-20).jpg
+- Джип 15: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5434857203).jpg
+- Пикап 15: Alexis Jazz, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Preferred_RV_Resort,_Light_blue_classic_Chevrolet_pickup_truck.jpg
+- БМВ 15: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_BMW_Mini_--_2016_--_5065-71.jpg
+- Тесла 15: The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_Roadster_-_Flickr_-_The_Car_Spy.jpg
+- Мустанг 16: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_GT_Mustang-20210225-RM-170121.jpg
+- Феррари 16: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191130.jpg
+- Мерседес 300SL 16: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SL,_TC_24,_Essen_(TCE42727).jpg
+- Ситроен 2CV 16: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Paris_Motor_Show_2018,_Paris_(1Y7A1989).jpg
+- Джип 16: Recruiternick, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2015_Jeep_Sport_Wrangler_Off-Road_Edition.jpg
+- Пикап 16: Bull-Doser, Public domain, https://commons.wikimedia.org/wiki/File:GMC_Pickup_(Byward_Auto_Classic).jpg
+- БМВ 16: tonylanciabeta, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:London_Classic_Car_Show_Olympia_2020_-_49573127087.jpg
+- Тесла 16: Steve Jurvetson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_ASM_Lineup_of_Vehicles.jpg
+- Мустанг 17: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1968_Ford_Mustang_Kulmbach-20220626-RM-155832.jpg
+- Феррари 17: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191101.jpg
+- Мерседес 300SL 17: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SL_(R_107)-_6302574.jpg
+- Ситроен 2CV 17: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_2_CV_6_Club,_Front_(2007-05-20).jpg
+- Джип 17: Seasider53, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pink_Jeep_2025.jpg
+- Пикап 17: dave_7 from Lethbridge, Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1964_Mini_pickup_truck_rear_(5967269045).jpg
+- БМВ 17: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_BMW_328_in_the_%22For_Sale%22_section_of_the_Classic_Car_Boot_Sale_(geograph_4922769).jpg
+- Тесла 17: Andy, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Stevenage_Day_2026_Tesla_Police_Car_-_geograph.org.uk_-_8341849.jpg
+- Мустанг 18: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Mustang_2-door_Hardtop_Coup%C3%A9-_6280159.jpg
+- Феррари 18: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191414_A.jpg
+- Мерседес 300SL 18: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W198_300_SL_Roadster_(1957)_Solitude_Revival_2022_1X7A0407.jpg
+- Ситроен 2CV 18: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_2_CV_Roadster_17RM0317.jpg
+- Джип 18: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5434858969).jpg
+- Пикап 18: Michael Barera, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Downtown_West_Allis_Classic_Car_Show_69_(1965_Chevrolet_C-K).jpg
+- БМВ 18: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_BMW_Mini_--_2016_--_5129-35.jpg
+- Тесла 18: Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_Visit_3_(9267529364).jpg
+- Мустанг 19: Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:At_Tallinn_2024_491.jpg
+- Феррари 19: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191243.jpg
+- Мерседес 300SL 19: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1957_Mercedes-Benz_300_SL_Roadster_Paul_Pietsch_Classic_2025_DSC_9005.jpg
+- Ситроен 2CV 19: Ezarate, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:IES3CV.JPG
+- Джип 19: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5435469282).jpg
+- Пикап 19: dave_7 from Lethbridge, Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1964_Mini_pickup_truck_dash_(5967269941).jpg
+- БМВ 19: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_BMW_Z3_on_the_move_in_the_Hedingham_Castle_Classic_and_Vintage_Car_Show_-_geograph.org.uk_-_6243621.jpg
+- Тесла 19: Chad Davis, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_car_in_front_of_protesters_in_Minneapolis.jpg
+- Мустанг 20: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Apollo_Bay_(AU),_Shelby_Mustang_GT500_--_2019_--_081017.jpg
+- Феррари 20: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191250.jpg
+- Мерседес 300SL 20: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W198_300_SL_Gullwing_in_competition_(1955)_Classic-Days_2022_IMG_6978.jpg
+- Ситроен 2CV 20: Ezarate, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Citroen3CVTandil.JPG
+- Джип 20: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5434855963).jpg
+- Пикап 20: dave_7 from Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1949_Austin_A40_pickup_truck_-_Flickr_-_dave_7.jpg
+- БМВ 20: Paul Bryan, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:1960_BMW_Isetta_at_the_Maxey_Classic_Car_Show,_August_2018_(geograph_5875086).jpg
+- Тесла 20: Steve Jurvetson from Los Altos, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_Tour_(3025958189).jpg
+- Мустанг 21: Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:At_Tallinn_2024_493.jpg
+- Феррари 21: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191128.jpg
+- Мерседес 300SL 21: Thesupermat, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2011_-_Mercedes_300_SL_-_002.jpg
+- Ситроен 2CV 21: Tobias "ToMar" Maier, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lomax_223_in_Babenhausen_(Swabia).jpg
+- Джип 21: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5435468194).jpg
+- Пикап 21: Michael Barera, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_Downtown_West_Allis_Classic_Car_Show_59_(1930_Ford_pickup).jpg
+- БМВ 21: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_BMW_2002_in_the_Classic_Car_Boot_Sale_in_Kings_Cross_(geograph_4923289).jpg
+- Тесла 21: Curlyrnd, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tesla_Low_Battery_Warning.png
+- Мустанг 22: Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:At_Tallinn_2024_492.jpg
+- Феррари 22: David290, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_Ferrari_sports_car_in_HK_20190608_191125.jpg
+- Мерседес 300SL 22: Thesupermat, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2011_-_Mercedes_300_SL_-_001.jpg
+- Джип 22: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5434858269).jpg
+- Пикап 22: Michael Barera, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_Downtown_West_Allis_Classic_Car_Show_52_(1937_Ford_pickup).jpg
+- БМВ 22: Robert Lamb, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:View_of_a_Mazda_2_and_BMW_3_Series_in_the_Hedingham_Castle_Classic_and_Vintage_Car_Show_-_geograph.org.uk_-_6242399.jpg
+- Тесла 22: Tony Webster, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tesla_Motors_Store_in_Honolulu,_Hawaii.jpg
+- Мустанг 23: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Ford_Mustang_GT_5.0_Front.jpg
+- Феррари 23: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:1963-05-19_Ferrari_Nr._111_von_Parkes_(Wrack).jpg
+- Мерседес 300SL 23: Johannes Maximilian, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W_198_IAA_2019_JM_1001.jpg
+- Джип 23: leyla.a, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeep_Off_Road_Track_at_Chicago_Auto_Show_(5435469828).jpg
