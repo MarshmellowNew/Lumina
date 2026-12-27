@@ -800,3 +800,103 @@
 - Кения 12: Dr Peter James Chisholm, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Savannah_al_parc_nacional_Tsavo_East,_Kenya.jpg
 - Новая Зеландия 12: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_Architecture_Building,_Lincoln_University_Campus,_New_Zealand_19.jpg
 - Италия 13: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ceiling_Pietro_Corniglia_Cinque_Terre_Sep23_A7C_06725.jpg
+- Греция 13: C messier, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%9C%CE%B7%CE%BD%CE%AC%CF%82,_%CE%A6%CE%B7%CF%81%CE%AC_0069.jpg
+- Индия 13: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_City_Palace,_Halls.jpg
+- Египет 13: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R03.jpg
+- Россия 13: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Pokrovsky_convent._img_009.jpg
+- Кения 13: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Old_and_young_elephant_in_savanna,_Northern_Mara,_Kenya.jpg
+- Новая Зеландия 13: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Landscape_around_Lake_Heron,_Canterbury,_New_Zealand_02.jpg
+- Италия 14: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manarola_Above_Cinque_Terre_Italy_Sep23_A7C_06833.jpg
+- Греция 14: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Building_at_the_crater_rim_near_Athinios_port_-_Santorini_-_Greece.jpg
+- Индия 14: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Downtown_Jaipur.jpg
+- Египет 14: Marc Ryckaert, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_Luxor_R19.jpg
+- Россия 14: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Spaso-Yevfimiyev_Monastery,_fortification._img_03.jpg
+- Кения 14: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_north_from_Lion_Rock_in_the_LUMO_Community_Wildlife_Sanctuary,_Kenya_2.jpg
+- Новая Зеландия 14: Michal Klajban, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aoraki_-_Mt_Cook,_Aoraki_-_Mount_Cook_National_Park,_New_Zealand.jpg
+- Италия 15: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trei_Fre_VG3744_Ship_Cinque_Terre_Sep23_A7C_06850.jpg
+- Греция 15: kallerna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Santor%C3%ADni_aerial.jpg
+- Индия 15: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_City_Palace,_Procession_3.jpg
+- Египет 15: Marc Ryckaert (MJJR), CC BY-SA 1.0, https://commons.wikimedia.org/wiki/File:Luxor_Nile_R03.jpg
+- Россия 15: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_the_Annunciation_and_bell_tower_at_the_Episcopal_Court._img_04.jpg
+- Кения 15: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_east_from_Lion_Rock_in_the_LUMO_Community_Wildlife_Sanctuary,_Kenya_2.jpg
+- Новая Зеландия 15: Mazzali, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:New_Zealand_landscape_1996.jpg
+- Италия 16: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:View_NE_Volastra_Cinque_Terre_Italy_Sep23_A7C_07192.jpg
+- Греция 16: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Grand_Celebration_-_Ibero_Cruceros_-_cruise_ship_-_Santorini_-_Greece_-_01.jpg
+- Индия 16: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Gate.jpg
+- Египет 16: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R18.jpg
+- Россия 16: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trinity_Gate_at_Rizopolozhensky_Convent.jpg
+- Кения 16: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_east_from_Lion_Rock_in_the_LUMO_Community_Wildlife_Sanctuary,_Kenya_4.jpg
+- Новая Зеландия 16: Roland Hipkins, Public domain, https://commons.wikimedia.org/wiki/File:Landscape,_New_Zealand,_Roland_Hipkins,_c.1935,.jpg
+- Италия 17: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Roof_San_Pietro_Corniglia_Cinque_Terre_Sep23_A7C_06762.jpg
+- Греция 17: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Santorin_(GR),_Fira_--_2017_--_2598.jpg
+- Индия 17: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_City_Palace,_Roofs.jpg
+- Египет 17: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Luxor_Nile_R02.jpg
+- Россия 17: Perituss, CC0, https://commons.wikimedia.org/wiki/File:Suzdal_Fire_Lookout_Tower.jpg
+- Кения 17: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_north-east_from_Lion_Rock_in_the_LUMO_Community_Wildlife_Sanctuary,_Kenya_2.jpg
+- Новая Зеландия 17: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Coast,_Australian_Fur_Seals_--_2019_--_3489.jpg
+- Италия 18: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volastra_Village_Surroundings_Cinque_Terre_Sep23_A7C_06883.jpg
+- Греция 18: Jules Verne Times Two, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Old_rowing_boat_on_a_rooftop,_Fira,_Santorini,_Greece_julesvernex2.jpg
+- Индия 18: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Roof.jpg
+- Египет 18: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R01.jpg
+- Россия 18: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Pokrovsky_convent._img_007.jpg
+- Кения 18: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_west_with_crepuscular_rays_and_Alcelaphus_buselaphus_cokii_pair_in_the_Tsavo_East_National_Park,_Kenya_3.jpg
+- Новая Зеландия 18: Mazzali, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:New_Zealand_sunset_landscape.jpg
+- Италия 19: СССР, CC BY-SA 2.5 ca, https://commons.wikimedia.org/wiki/File:Cinque_Terre_from_Manarola.jpg
+- Греция 19: Jules Verne Times Two, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Restaurant_at_sunset,_Fira,_Santorini,_Greece_(approx._GPS_location)_julesvernex2.jpg
+- Индия 19: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_City_Palace,_Diwan-i_Khas.jpg
+- Египет 19: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R09.jpg
+- Россия 19: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Pokrovsky_convent._img_035.jpg
+- Кения 19: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Two_elands_on_savanna_landscape,_Maasai_Mara_National_Reserve,_Kenya.jpg
+- Италия 20: СССР, CC BY-SA 2.5 ca, https://commons.wikimedia.org/wiki/File:Cinque_Terre_from_Manarola1.jpg
+- Греция 20: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Grand_Celebration_-_Ibero_Cruceros_-_cruise_ship_-_Santorini_-_Greece_-_02.jpg
+- Индия 20: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Jantar_Mantar,_Shadow.jpg
+- Египет 20: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R10.jpg
+- Россия 20: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Pokrovsky_convent._img_011.jpg
+- Кения 20: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_west_with_crepuscular_rays_and_Alcelaphus_buselaphus_cokii_pair_in_the_Tsavo_East_National_Park,_Kenya_2.jpg
+- Италия 21: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Terraces_Manarola_Volastra_Cinque_Terre_Sep23_A7C_06874.jpg
+- Греция 21: Jules Verne Times Two, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Iron_gate_at_sunset,_Fira,_Santorini,_Greece_(approx._GPS_location)_julesvernex2.jpg
+- Индия 21: This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Jantar_Mantar.jpg
+- Египет 21: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R22.jpg
+- Россия 21: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_the_Resurrection_of_Christ._img_01.jpg
+- Кения 21: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fred_the_elephant_walking_away_into_savanna,_Northern_Mara,_Kenya.jpg
+- Италия 22: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:NW_Manarola_Cinque_Terre_Sep23_A7C_06713.jpg
+- Греция 22: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Korfos_-_Thirassia_-_Thirasia_-_Santorini_-_Greece_-_35.jpg
+- Индия 22: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_City_Palace,_Diwan-i_Khas_2.jpg
+- Египет 22: Marc Ryckaert, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R02.jpg
+- Россия 22: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_the_Resurrection_of_Christ._img_05.jpg
+- Кения 22: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Savanna_Serengeti_Table_Mountain_Masai_Mara_Nov26_A7R_07505.jpg
+- Италия 23: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:View_West_Manarola_Cinque_Terre_Sep23_A7C_07144.jpg
+- Греция 23: Treephoto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Old_vines_at_Domaine_Sigalas_in_Santorini,_Greece.jpg
+- Индия 23: Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Birla_Mandir,_Jaipur,_India,_2009-12-05,_DD_0012.jpg
+- Египет 23: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R05.jpg
+- Россия 23: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Church_of_Saints_Peter_and_Paul._img_01.jpg
+- Кения 23: Daniel Case, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Buffalo_herd_in_misty_morning_on_savanna_seen_from_balloon,_Maasai_Mara,_Kenya.jpg
+- Италия 24: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Parking_Manarola_Cinque_Terre_Sep23_A7C_06885.jpg
+- Греция 24: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:07-17-2012_-_Oia_-_Santorini_-_Greece_-_15.jpg
+- Индия 24: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_City_Palace,_Procession_2.jpg
+- Египет 24: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_R01.jpg
+- Россия 24: Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Paraskeva_Pyatnitsa_Church_-_Suzdal.jpg
+- Кения 24: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_south-east_from_the_south_of_Taita_Hills_Game_Lodge_within_the_Taita_Hills_Wildlife_Sanctuary_in_Kenya_3.jpg
+- Италия 25: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Monorail_Transporter_Corniglia_Cinque_Terre_Sep23_A7C_07042.jpg
+- Греция 25: Moonik, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Athinios_Port_in_Santorini,_Greece_002.jpg
+- Индия 25: Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Silver_pot_reflections,_City_Palace.jpg
+- Египет 25: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_R07.jpg
+- Россия 25: Alexxx1979, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal_P7140156_2350.jpg
+- Кения 25: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_south-east_from_the_south_of_Taita_Hills_Game_Lodge_within_the_Taita_Hills_Wildlife_Sanctuary_in_Kenya_2.jpg
+- Италия 26: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manarola_NW_Cinque_Terre_Sep23_A7C_07237.jpg
+- Греция 26: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Graffiti_-_Perissa_-_Santorini_-_Greece_-_01.jpg
+- Египет 26: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_Ships_R11.jpg
+- Россия 26: Perituss, CC0, https://commons.wikimedia.org/wiki/File:Suzdal_Kremlin_2024.jpg
+- Кения 26: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_south-east_from_the_south_of_Taita_Hills_Game_Lodge_within_the_Taita_Hills_Wildlife_Sanctuary_in_Kenya_4.jpg
+- Италия 27: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Monorail_Transporter_Detail_Corniglia_Cinque_Terre_Sep23_A7C_07044.jpg
+- Греция 27: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Quad_-_Santorini_-_Greece_-_01.jpg
+- Египет 27: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_R05.jpg
+- Россия 27: Alexxx1979, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Kamenka_River_P7140122_2350.jpg
+- Кения 27: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_south-east_from_the_south-west_of_Taita_Hills_Game_Lodge_within_the_Taita_Hills_Wildlife_Sanctuary_in_Kenya_2.jpg
+- Италия 28: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vineyards_Terraces_Volastra_Cinque_Terre_Sep23_A7C_06780.jpg
+- Египет 28: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nile_Luxor_R17.jpg
+- Россия 28: Alexxx1979, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Suzdal._Kamenka_River_P7140082_2350.jpg
+- Кения 28: CT Cooper, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Savanna_towards_the_east_by_the_windmill_of_the_Ndara_Borehole_in_the_Tsavo_East_National_Park,_Kenya.jpg
+- Италия 29: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bright_Colour_Buildings_Manarola_Cinque_Terre_Sep23_A7C_07153.jpg
+- Египет 29: Marc Ryckaert (MJJR), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Aswan_Nile_R17.jpg
+- Россия 29: Perituss, CC0, https://commons.wikimedia.org/wiki/File:Suzdal_2024_02.jpg
