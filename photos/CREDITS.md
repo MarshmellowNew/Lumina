@@ -1100,3 +1100,103 @@
 - Закат на море 27: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunset,_Kuta,_Bali,_Indonesia,_20220825_1752_0877.jpg
 - Ледник 27: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Brei%C3%B0amerkurj%C3%B6kull_glacier,_Iceland,_20240719_1427_2618.jpg
 - Тропический пляж 27: Chmee2, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Senecio_leucanthemifolius_on_the_beach_close_to_%C3%93rzola_on_Lanzarote,_June_2013_(4).jpg
+- Берёзовая роща 27: Dmitry Ivanov., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bird_house_in_Korolyov,_Moscow_Oblast.jpg
+- Горное озеро 28: Baltimore & Ohio Railroad Company, Public domain, https://commons.wikimedia.org/wiki/File:Mountain_Lake_Park_Maryland_from_Book_of_the_Royal_Blue_April_1909_Vol_12_No_07_Page_09.jpg
+- Водопад 28: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hestava%C3%B0sfoss_Waterfall,_Iceland,_20240720_1335_3010.jpg
+- Колизей: Diliff, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg
+- Тадж-Махал: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20191204_Taj_Mahal_Agra_0647_6556.jpg
+- Мачу-Пикчу: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG
+- Пирамиды Гизы: Ricardo Liberato, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg
+- Биг-Бен: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:London_Big_Ben_Inner_Clock_Face_1070925-PSD.jpg
+- Статуя Свободы: H. Zell, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_Paris_2007-05-29.jpg
+- Ангкор-Ват: Pierre André Leclercq, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2014-Cambodge_Angkor_Wat_(21).jpg
+- Стоунхендж: Sumit Surai, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stonehenge_from_the_north.jpg
+- Акрополь: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Owl_of_Athena,_Acropolis_museum,_Athens,_Greece-2.jpg
+- Бранденбургские ворота: א (Aleph) Creator: Johann Gottfried Schadow, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_Quadriga_at_Night.jpg
+- Венеция: This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:San_Stae_on_the_Grand_Canal_sunrise.jpg
+- Чичен-Ица: Daniel Schwen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg
+- Колизей 2: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Cross_Colosseum_Rome_Italy.jpg
+- Тадж-Махал 2: Yann; edited by King of Hearts, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg
+- Мачу-Пикчу 2: Allard Schmidt (The Netherlands), Public domain, https://commons.wikimedia.org/wiki/File:Peru_Machu_Picchu_Sunrise.jpg
+- Пирамиды Гизы 2: Mona Hassan Abo-Abda, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Giza_Pyramids_during_%22Forever_is_Now%22_exhibition.jpg
+- Биг-Бен 2: Photo by and (c)2008 Derek Ramsey (Ram-Man). Co-attribution must be given to the, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Paeonia_%27Big_Ben%27_(1992-1380*B)_Buds.jpg
+- Статуя Свободы 2: 銀河市長, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Statue_of_liberty_front.jpg
+- Ангкор-Ват 2: Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Angkor_Wat,_Camboya,_2013-08-15,_DD_022.JPG
+- Стоунхендж 2: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_18.JPG
+- Акрополь 2: A.Savin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg
+- Бранденбургские ворота 2: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Minerva_statue_-_Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany.jpg
+- Венеция 2: This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Canal_Grande_Chiesa_della_Salute_e_Dogana_dal_ponte_dell_Accademia.jpg
+- Чичен-Ица 2: As described in source. Please credit "Family photo collection of Infrogmation"., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chichen_Itza_Junio_1973_-_Monjas_Path.jpg
+- Колизей 3: Diliff, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg
+- Тадж-Махал 3: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20191204_Taj_Mahal_Agra_0658_6566.jpg
+- Мачу-Пикчу 3: Hiram Bingham III, Public domain, https://commons.wikimedia.org/wiki/File:Machu_Picchu.png
+- Пирамиды Гизы 3: Eduard Spelterini, Public domain, https://commons.wikimedia.org/wiki/File:Spelterini_Pyramids.jpg
+- Биг-Бен 3: Julian Herzog (Website), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Big_Ben_Elizabeth_Tower_London_2023_01.jpg
+- Статуя Свободы 3: Christian David, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_and_a_sightseeing_boat,_Liberty_Island,_New_York.jpg
+- Ангкор-Ват 3: Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Angkor_Wat,_Camboya,_2013-08-15,_DD_014.JPG
+- Стоунхендж 3: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Memorial_junto_a_Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_01.JPG
+- Акрополь 3: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens_evening_moon.jpg
+- Бранденбургские ворота 3: Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg
+- Венеция 3: Julian Herzog (Website), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Grand_Canal_Santa_Maria_della_Salute_Vaporetto_Gondola_Venice_01.jpg
+- Чичен-Ица 3: Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Templo_el_Castillo_-_Chichen_Itza-Yucatan-Mexico0222.jpg
+- Колизей 4: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Sabazios_Colosseum_Rome_Italy.jpg
+- Тадж-Махал 4: Antrix3, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aks_The_Reflection_Taj_Mahal.jpg
+- Мачу-Пикчу 4: Colegota, CC BY-SA 2.5 es, https://commons.wikimedia.org/wiki/File:Machu-picchu-c12.jpg
+- Пирамиды Гизы 4: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pyramids_of_Giza_and_boat_pit.jpg
+- Биг-Бен 4: Julian Herzog (Website), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Big_Ben_Elizabeth_Tower_London_2023_01_Detail.jpg
+- Статуя Свободы 4: Christian David, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_statue,_Liberty_Island,_New_York.jpg
+- Ангкор-Ват 4: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20171126_Angkor_Wat_4712_DxO.jpg
+- Стоунхендж 4: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_13.JPG
+- Акрополь 4: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Head_of_Lion_edge_Parthenon_Acropolis_Athens_Greece.jpg
+- Бранденбургские ворота 4: Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts.jpg
+- Венеция 4: Saffron Blaze, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Venice_Gondola_Grand_Canal.jpg
+- Чичен-Ица 4: As described in source. Please credit "Family photo collection of Infrogmation"., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chichen_Itza_Junio_1973_-_Iguana.jpg
+- Колизей 5: Anil Öztas, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg
+- Тадж-Махал 5: Yann (talk), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg
+- Мачу-Пикчу 5: Martin St-Amant (S23678), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg
+- Пирамиды Гизы 5: David Roberts, Public domain, https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg
+- Биг-Бен 5: Ввласенко, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Big_Ben_in_the_June_evening.jpg
+- Статуя Свободы 5: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_New_York_City,_20231001_1037_0857.jpg
+- Ангкор-Ват 5: Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Wat,_Brama_Angkor_Wat_(33).jpg
+- Стоунхендж 5: DeFacto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stonehenge_2016.jpg
+- Акрополь 5: Giles Laurent, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg
+- Бранденбургские ворота 5: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mars_statue_-_Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany.jpg
+- Венеция 5: kallerna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg
+- Чичен-Ица 5: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Serpent_%C3%A0_plumes_Chichen_Itza.jpg
+- Колизей 6: Tournasol7, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome_(15).jpg
+- Тадж-Махал 6: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20191204_Taj_Mahal_Agra_0657_6563_DxO.jpg
+- Мачу-Пикчу 6: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_60.JPG
+- Пирамиды Гизы 6: Petar Milošević, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg
+- Биг-Бен 6: Colin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Big_Ben_Inner_Clock_Face.jpg
+- Статуя Свободы 6: Christian David, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_Liberty_Island,_New_York_-_April_2026.jpg
+- Ангкор-Ват 6: Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Wat,_Brama_Angkor_Wat_(21).jpg
+- Стоунхендж 6: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_08.JPG
+- Акрополь 6: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Doric_column_inside_the_Propylaea_Acropolis_Athens_Greece.jpg
+- Бранденбургские ворота 6: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany_-_02.jpg
+- Венеция 6: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20110722_Venice_Santa_Maria_della_Salute_4459.jpg
+- Чичен-Ица 6: Fcb981, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_2.jpg
+- Колизей 7: Tournasol7, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome_(13).jpg
+- Тадж-Махал 7: iMahesh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg
+- Мачу-Пикчу 7: Martin St-Amant (S23678), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.2.jpg
+- Пирамиды Гизы 7: Chloekwak, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_Pyramids_of_Giza_in_Egypt.jpg
+- Биг-Бен 7: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Big_Ben,_Londres,_Inglaterra,_2022-11-23,_DD_70-72_HDR.jpg
+- Статуя Свободы 7: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Statue_of_Liberty_--_2012_--_6660.jpg
+- Ангкор-Ват 7: Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Wat,_Brama_Angkor_Wat_(16).jpg
+- Стоунхендж 7: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_02.JPG
+- Акрополь 7: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Restoration_work_Parthenon_facade_Acropolis_Athens_Greece.jpg
+- Бранденбургские ворота 7: Martin Fisch, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_20240526.jpg
+- Венеция 7: Ввласенко, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rainy._The_Grand_Canal_near_the_Rialto_Bridge._Venice.jpg
+- Чичен-Ица 7: As described in source. Please credit "Family photo collection of Infrogmation"., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chichen_Itza_Junio_1973_-_Sweathbaths.jpg
+- Колизей 8: Tournasol7, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome_(11).jpg
+- Тадж-Махал 8: Diego Delso, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:El_Taj_Mahal-Agra_India0009.JPG
+- Мачу-Пикчу 8: Pierre André Leclercq, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Genealogie_des_empereurs_incas_du_Machu_Picchu_(Aguas_Calientes).jpg
+- Пирамиды Гизы 8: Félix Bonfils, CC0, https://commons.wikimedia.org/wiki/File:Giza,_Pyramids,_Pictures,_F._Bonfils,_photo_6_of_27_-_Archivio_fotografico_Museo_Egizio,_Turin_INV01_008.jpg
+- Биг-Бен 8: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Big_Ben,_Londres,_Inglaterra,_2022-11-23,_DD_73-75_HDR.jpg
+- Статуя Свободы 8: Carlos Delgado, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_-_04.jpg
+- Ангкор-Ват 8: Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Wat,_Brama_Angkor_Wat_(07).jpg
+- Стоунхендж 8: Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_05.JPG
+- Акрополь 8: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:View_of_the_Acropolis_of_Athens_from_Lycabettus,_20240531_1922_9902.jpg
+- Бранденбургские ворота 8: Norbert Nagel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany_-_01.jpg
+- Венеция 8: Didier Descouens, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ca%27Loredan_Venice.jpg
+- Чичен-Ица 8: edenpictures, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chaac_Face_-_Chichen_Itza_2024.jpg
+- Колизей 9: Jebulon, CC0, https://commons.wikimedia.org/wiki/File:Vertical_view_Colosseum_Rome_Italy.jpg
