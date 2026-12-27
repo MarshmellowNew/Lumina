@@ -100,3 +100,103 @@
 - Подсолнух 26: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Parakeet_Sunflower_IIT_Mandi_Himachal_Jun20_D72_16045.jpg
 - Анемона 26: Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anemone_03.jpg
 - Тюльпаны 27: Alexey V. Kurochkin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tulip_cultivar_%27Banja_Luka%27_15_May_2022_(IMGP1135p).jpg
+- Подсолнух 27: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Krabbenspinne_Misumena_vatia_auf_Sonnenblume-20190727-RM-075353.jpg
+- Анемона 27: Dominicus Johannes Bergsma, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anemone_hupehensis_02.JPG
+- Тюльпаны 28: Kor!An (Андрей Корзун), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Tulip_double_cv.02.JPG
+- Подсолнух 28: Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sunflowers_cultivated_in_Southern_France_01.jpg
+- Анемона 28: Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anemone_coronaria_-_Poppy_anemone_01.jpg
+- Анемона 29: Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Anemone_blanda_-_Winter_windflower_02.jpg
+- Ёлка: Petar Milošević, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B6%D0%B8%D1%9B%D0%BD%D0%B0_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0_(traditional_Christmas_dinner;_Folklore_of_Serbia).jpg
+- Фейерверк: New York-air, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Silvesterfeuerwerk_Hamburg_Willkommen_2026_Blick_von_Elbbr%C3%BCcken_(cropped).jpg
+- Вертеп огней: Kim Hansen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sct_Mathias_xmas_illumination_2010-12-14.jpg
+- Щелкунчик: Raul654, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nutcrackers.jpg
+- Зимний лес: Aleks G, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Russia._Moscow_Region._Winter_pine_wood,_lake_Kratovskoe_area.JPG
+- Олени в снегу: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Equus_a._asinus,_Neuss_(DE)_--_2023_--_0082.jpg
+- Окно зимой: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Prinzipalmarkt_--_2014_--_4516-20-2.jpg
+- Ёлка 2: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche,_Innenansicht_--_2018_--_0580.jpg
+- Фейерверк 2: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Schlossplatz,_Fr%C3%BChjahrssend_--_2019_--_4145.jpg
+- Вертеп огней 2: Kim Hansen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Viborg_Christmas_street_illumination_2010-11-30.jpg
+- Щелкунчик 2: Ladypink.Fairydust, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wooden_Nutcracker_Soldier_Toy.jpg
+- Зимний лес 2: Jörg Braukmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Winter_auf_dem_Melpertser_Rasenberg.jpg
+- Олени в снегу 2: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ardea_cinerea,_Krefeld_(DE)_--_2024_--_0240.jpg
+- Окно зимой 2: Yann Forget, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vitrine_des_magasins_de_luxe_Cartier,_Gen%C3%A8ve.jpg
+- Ёлка 3: Benh LIEU SONG (Flickr), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Galerie_Lafayette_Haussmann_Dome.jpg
+- Фейерверк 3: Andreas Weith, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_(2).jpg
+- Вертеп огней 3: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Buldern,_Schloss_Buldern_--_2015_--_0040-4.jpg
+- Щелкунчик 3: BorgoamEN lkorai, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:HKCEC_Wan_Chai_North_Xmas_n_decoration_%E8%83%A1%E6%A1%83%E5%A4%BE%E5%AD%90_Nussknackers_wooden_dolls_December_2018_SSG.jpg
+- Зимний лес 3: Werner Bietenhader (1899–1986), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Snowy_Forest_Bassersdorf_1_r.jpg
+- Олени в снегу 3: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_domesticus,_Neuss_(DE)_--_2022_--_0240.jpg
+- Окно зимой 3: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Weihnachtsdekoration_im_Schaufenster-20061218-RM-224118.jpg
+- Ёлка 4: Thomas Wolf (Der Wolf im Wald), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Weihnachtsbaum_R%C3%B6merberg.jpg
+- Фейерверк 4: Andreas Weith, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_(1).jpg
+- Вертеп огней 4: Krzysztof Popławski, CC BY 4.0, https://commons.wikimedia.org/wiki/File:January_Uprising_Square_and_Sosnowiec_G%C5%82%C3%B3wny_Train_Station_at_night_with_winter_illumination.jpg
+- Щелкунчик 4: Schlurcher, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Nussknacker-lebensgro%C3%9F.jpg
+- Зимний лес 4: Radomír Šalda, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Karl%C5%A1tejn_in_winter.jpg
+- Олени в снегу 4: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:G._gallus_domesticus,_Neuss_(DE)_--_2023_--_0062.jpg
+- Окно зимой 4: Jules Verne Times Two, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Armaz%C3%A9ns_do_Chiado_at_dusk_and_with_Christmas_decorations,_Lisbon,_Portugal_julesvernex2.jpg
+- Ёлка 5: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lambertibrunnen_--_2020_--_3892.jpg
+- Фейерверк 5: Thomas Wolf (Der Wolf im Wald), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Silvester_Frankfurt.jpg
+- Вертеп огней 5: George Chernilevsky, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Old_Tower_night_winter_2009_G2.jpg
+- Щелкунчик 5: Polylerus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nutcrackers-LA-CA-12-11.JPG
+- Зимний лес 5: Aleks G, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Russia._Moscow_Region._Winter_wood,_lake_Kratovskoe_area.JPG
+- Олени в снегу 5: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ursus_arctos,_Kuterevo_(HR)_--_2022_--_0547.jpg
+- Окно зимой 5: Jens Cederskjold, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Window_with_Christmas_decorations_-_panoramio.jpg
+- Ёлка 6: H005, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Post_Tower_X-Mas_yellow-red.jpg
+- Фейерверк 6: Uoaei1, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Maria_Anzbach_Neujahrs-Feuerwerk_2016.JPG
+- Вертеп огней 6: PantheraLeo1359531, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hofer_Weihnachtsmarkt_20241130_HOF8358_RAW-Export.jpg
+- Щелкунчик 6: Chris Olszewski, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Christmas_decorations_in_Queen_Street_Mall,_Brisbane_in_2015_03.jpeg
+- Зимний лес 6: Pudelek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Beskid_S%C4%85decki_in_winter_2016_05.jpg
+- Олени в снегу 6: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ursus_arctos,_Kuterevo_(HR)_--_2022_--_0379.jpg
+- Окно зимой 6: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rathaus,_-Weihnachtsmarkt-_--_2012_--_9396.jpg
+- Ёлка 7: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bonn,_Weihnachtsmarkt_am_M%C3%BCnsterplatz_--_2023_--_1577.jpg
+- Фейерверк 7: CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Marina-Bay_Singapore_Firework-launching-CNY-2015-03.jpg
+- Вертеп огней 7: George Chernilevsky, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Old_Tower_night_winter_2009_G1.jpg
+- Щелкунчик 7: Strigo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nutcrackers_soldiers_Berlin_2006.jpg
+- Зимний лес 7: Fancy Fox Jr, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Snowy_forest_during_winter.jpg
+- Олени в снегу 7: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ursus_arctos,_Kuterevo_(HR)_--_2022_--_0166.jpg
+- Окно зимой 7: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Prinzipalmarkt_35_--_2022_--_5131.jpg
+- Ёлка 8: Norbert Nagel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Christmas_tree_on_Place_Kl%C3%A9ber,_Strasbourg,_creative_edit_in_gold_and_ice_blue_-_2026-12-20_-_A7R00162.jpg
+- Фейерверк 8: Ximeg, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wildsch%C3%B6nau_feiert_Neues_Jahr_01.jpg
+- Вертеп огней 8: PantheraLeo1359531, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Weihnachtsbaum_am_Lorenzpark_20241130_HOF8432_RAW-Export.jpg
+- Щелкунчик 8: Celcom at English Wikipedia, CC BY 3.0, https://commons.wikimedia.org/wiki/File:NutcrackerCollection.JPG
+- Зимний лес 8: Aleks G, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B4%D1%8F%D0%BD%D0%BE%D0%B9_%D0%BB%D0%B5%D1%81.jpg
+- Олени в снегу 8: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Strix_aluco,_Neuss_(DE)_--_2022_--_0132.jpg
+- Окно зимой 8: Isiwal, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Graz_Stadtpfarrkirche_Advent_2019-5179.jpg
+- Ёлка 9: aismallard, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Looking_up_at_a_large_Christmas_tree.jpg
+- Фейерверк 9: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Send_--_2018_--_1756.jpg
+- Вертеп огней 9: Basotxerri, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BClheim-Ruhr_-_Stadthafen_01.jpg
+- Щелкунчик 9: Dr. Bernd Gross, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nussknacker-Veranda_in_Dresden_5.JPG
+- Зимний лес 9: Prasan Shrestha, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Snowy_browed_flycatcher.jpg
+- Олени в снегу 9: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:G._gallus_domesticus,_Neuss_(DE)_--_2022_--_0248.jpg
+- Окно зимой 9: August Geyler, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eingang_des_Hotels_Auersberg_Haus.jpg
+- Ёлка 10: Adrian Tync, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Racib%C3%B3rz_Chistmas_bauble_in_Assumption_church_2023.jpg
+- Фейерверк 10: Ximeg, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wildsch%C3%B6nau_feiert_Neues_Jahr_02.jpg
+- Щелкунчик 10: Kora27, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nussknaker_bei_der_Produktion._Seiffen._IMG_4705WI.jpg
+- Зимний лес 10: Казбеков Нуржан Есенгельдиевич, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Burabay_winter.jpg
+- Олени в снегу 10: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:C._capreolus,_Neuss_(DE)_--_2022_--_0042.jpg
+- Окно зимой 10: Infrogmation of New Orleans, CC BY 2.0, https://commons.wikimedia.org/wiki/File:WWOZ_Radio_French_Market_Building_-_Christmas_Decorations_2017_05.jpg
+- Ёлка 11: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Lambertiplatz_--_2014_--_4635.jpg
+- Фейерверк 11: CEphoto, Uwe Aranas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Marina-Bay_Singapore_Firework-launching-CNY-2015-07.jpg
+- Щелкунчик 11: Seanbhean-chríonna-caite, CC0, https://commons.wikimedia.org/wiki/File:Slightly_Gay_Nutcrackers.jpg
+- Зимний лес 11: Евгений774, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D0%B0%D0%B9.jpg
+- Олени в снегу 11: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_domesticus,_Neuss_(DE)_--_2022_--_0189.jpg
+- Окно зимой 11: Ciara Ní Riain, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Yule_goats_in_Christmas_window.jpg
+- Ёлка 12: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Platz_des_Westf%C3%A4lischen_Friedens,_Weihnachtsmarkt_--_2024_--_6798.jpg
+- Фейерверк 12: Ximeg, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wildsch%C3%B6nau_feiert_Neues_Jahr_03.jpg
+- Щелкунчик 12: fotogoocom, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Nu%C3%9Fknacker_-_panoramio_(1).jpg
+- Зимний лес 12: Werner Bietenhader (1899–1986), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Snowy_Forest_Bassersdorf_1_l.jpg
+- Олени в снегу 12: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:C._capreolus,_Neuss_(DE)_--_2022_--_0024.jpg
+- Окно зимой 12: mattbuck (category), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wraxall_2013_MMB_06.jpg
+- Ёлка 13: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Sythen,_Weg_am_Silbersee_III_--_2019_--_2995.jpg
+- Фейерверк 13: Ximeg, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wildsch%C3%B6nau_feiert_Neues_Jahr_07.jpg
+- Щелкунчик 13: Kora27, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nussknacker._Chemnitz._IMG_8117WI.jpg
+- Зимний лес 13: W.carter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg
+- Олени в снегу 13: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:C._capreolus,_Neuss_(DE)_--_2022_--_0009.jpg
+- Окно зимой 13: Ruth Hartnup from Vancouver, Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Christmas_angel_(11594936094).jpg
+- Ёлка 14: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_K%C3%B6nigsplatz,_Weihnachtsschmuck_--_2022_--_9531.jpg
+- Фейерверк 14: Freddy2001, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2017-01-01_Roermond,_Feuerwerk_(05)_(freddy2001).jpg
+- Щелкунчик 14: Dr. Bernd Gross, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Olbernhauer_Reiterlein.jpg
+- Зимний лес 14: Bayerwaldpfade, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Np-winter.jpg
+- Олени в снегу 14: Anil Öztas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Felis_catus,_Gra%C4%8Dac_(HR)_--_2022_--_0030.jpg
+- Окно зимой 14: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Prinzipalmarkt_5,_Arkaden_--_2020_--_4090-2.jpg
+- Ёлка 15: Flocci Nivis, CC BY 4.0, https://commons.wikimedia.org/wiki/File:20230107_St._Martha_N%C3%BCrnberg_03.jpg
