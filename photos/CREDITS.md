@@ -400,3 +400,103 @@
 - Лиса 12: Manojkiri photography, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_9.jpg
 - Медведь 12: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_mother_and_cub.jpg
 - Кот 12: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Cat_in_Piran,_Slovenia,_20240504_1600_8594.jpg
+- Пингвины 12: Bernard Gagnon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_penguin_at_Boulders_Beach_03.jpg
+- Дельфин 12: Taisyo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dolphin_jump_at_Okichan_Theater_20080915.jpg
+- Ёж 12: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Blossoms_Hedgehog_Gourd_Mawphanlur_Oct24_A7CR_04362.jpg
+- Фламинго 12: User:JeremyA, Public domain, https://commons.wikimedia.org/wiki/File:Calder_Flamingo.jpg
+- Слон 13: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pashmina_scarf_with_woven_elephant_design_03.jpg
+- Лиса 13: Manojkiri photography, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_1.jpg
+- Медведь 13: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_cub_14_months_scratching_back.jpg
+- Кот 13: Etaped, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cautious_Tabby_Red_Cat.jpg
+- Пингвины 13: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Simon%E2%80%99s_Town_(ZA),_Boulders_Beach,_Penguin_Colony_--_2024_--_3429.jpg
+- Дельфин 13: Garst, Warren, 1922-2016, photographer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Striped_dolphin_jumping_out_of_water_-_DPLA_-_f5d9226a39f1acbd7c29f80495fff36a.jpg
+- Ёж 13: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hedgehog_Gourd_Plants_Mawphanlur_Oct24_A7CR_04289.jpg
+- Фламинго 13: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(11).jpg
+- Слон 14: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pashmina_scarf_with_woven_elephant_design_05.jpg
+- Лиса 14: Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_fox_2025_05_30.jpg
+- Медведь 14: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_female_2.jpg
+- Кот 14: Alvesgaspar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cat_March_2010-1.jpg
+- Пингвины 14: Satdeep Gill, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Penguins_at_Boulders_Beach_04.jpg
+- Дельфин 14: Quartl, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dolphin_salto_qtl1.jpg
+- Ёж 14: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fruit_Tendril_Hedgehog_Gourd_Mawphanlur_Oct24_A7CR_04294.jpg
+- Фламинго 14: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(3).jpg
+- Слон 15: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Desert_elephant_(Loxodonta_africana)_spraying_sand.jpg
+- Лиса 15: Manojkiri photography, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_7.jpg
+- Медведь 15: Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_brown_bear_(Ursus_arctos_arctos)_female_4.jpg
+- Кот 15: Alvesgaspar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cat_August_2010-2.jpg
+- Пингвины 15: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wikimania_2018,_Cape_Town_(_1050599).jpg
+- Дельфин 15: Magnus Kjaergaard, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spinner_dolphin_jumping.JPG
+- Ёж 15: George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Erinaceus_roumanicus_2013_G5.jpg
+- Фламинго 15: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(12).jpg
+- Слон 16: Rob Hooft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Elephant_Kruger_2003.jpg
+- Лиса 16: Manojkiri photography, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_8.jpg
+- Медведь 16: Byrdyak, CC BY 4.0, https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D0%B4%D0%BC%D1%96%D0%B4%D1%8C_%D1%83_%D0%BB%D1%96%D1%81%D1%96.jpg
+- Кот 16: Alvesgaspar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cat_March_2010-2.jpg
+- Пингвины 16: Bernard Gagnon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_penguins_at_Boulders_Beach.jpg
+- Дельфин 16: SilvaMónica444, Public domain, https://commons.wikimedia.org/wiki/File:Dolphin_pantropical.jpg
+- Ёж 16: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Juvenile_Erinaceus_europaeus_kallerna.JPG
+- Фламинго 16: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(23).jpg
+- Слон 17: Basile Morin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sitting_Asian_elephant_(Elephas_maximus)_bathing_in_Tad_Lo_river,_Laos.jpg
+- Лиса 17: Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_Fox_2025_10_01.jpg
+- Медведь 17: Robert F. Tobler, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.png
+- Кот 17: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20160729_-_Stray_cat_-_Mandalay_Hill_-_Mandalay,_Myanmar_-_5862.jpg
+- Пингвины 17: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Penguins,_Cape_Town_(_1050594).jpg
+- Дельфин 17: Amada44, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:UShaka_Dolphin_show.JPG
+- Ёж 17: PetroKaterynych, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%87%D0%B6%D0%B0%D0%BA_%D0%B7%D0%B2%D0%B8%D1%87%D0%B0%D0%B9%D0%BD%D0%B8%D0%B9_%D0%B1%D1%96%D0%BB%D1%8F_%D0%93%D0%BE%D0%BB%D0%BE%D1%81%D1%96%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BB%D1%96%D1%81%D1%83.jpg
+- Фламинго 17: Betame, CC0, https://commons.wikimedia.org/wiki/File:Thane_creek_Flamingo_Scantuary.jpg
+- Слон 18: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Hafen,_ehem._Sch%C3%BCttvorrichtung_--_2020_--_8064.jpg
+- Лиса 18: Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_Fox_2025_10_07.jpg
+- Медведь 18: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bern_B%C3%A4renpark_B%C3%A4r-20120807-RM-191003.jpg
+- Кот 18: Carlos Valenzuela, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cat_front2017.jpg
+- Пингвины 18: Godot13, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguins_(Pygoscelis_antarctica)_04_on_iceberg.jpg
+- Дельфин 18: Karlbrix, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jumping_dolphin.jpg
+- Ёж 18: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Siili.JPG
+- Фламинго 18: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(4).jpg
+- Слон 19: Basile Morin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Asian_elephant_walking_in_Tad_Lo_river_at_golden_hour,_Bolaven_Plateau,_Laos.jpg
+- Лиса 19: Manojkiri photography, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_3.jpg
+- Медведь 19: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bern_B%C3%A4renpark_B%C3%A4r-20120807-RM-190637.jpg
+- Кот 19: Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kot_na_ulicy_D%C5%BCakarty_w_Indonezji,_20220828_1635_1446.jpg
+- Пингвины 19: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Penguins,_Cape_Town_(P1050593).jpg
+- Дельфин 19: Parchaco, CC0, https://commons.wikimedia.org/wiki/File:Long-beaked_dolphin_in_R%C3%A9union4.jpg
+- Ёж 19: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_2.JPG
+- Фламинго 19: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(2).jpg
+- Слон 20: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Moyar_River_Camp_Elephant_Bath_Mudumalai_Mar21_A7C_00333.jpg
+- Лиса 20: Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_Fox_2025_09_28_04.jpg
+- Медведь 20: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%C3%84ht%C3%A4rin_karhut_7.jpg
+- Кот 20: Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kot_domowy_w_trawie,_Podole,_wojew%C3%B3dztwo_%C5%9Bwi%C4%99tokrzyskie,_20260419_0933_5218.jpg
+- Пингвины 20: Christopher Michel, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg
+- Дельфин 20: 1wkmdn, CC0, https://commons.wikimedia.org/wiki/File:Dolphin_off_the_coast_of_Southern_California.jpg
+- Ёж 20: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_4.JPG
+- Фламинго 20: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(6).jpg
+- Слон 21: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ammu_Juvenile_Camp_Elephant_Mudumalai_Mar21_A7C_00307.jpg
+- Лиса 21: Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_Fox_2025_09_28_05.jpg
+- Медведь 21: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Zoo_Braunb%C3%A4r-20110912-RM-142316.jpg
+- Кот 21: Nikolai Bulykin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D1%85%D0%B0%D1%88,_%D0%BA%D0%BE%D1%88%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%90%D0%B1%D0%B0%D1%8F_(4).jpg
+- Пингвины 21: Jopparn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Penguins_at_Boulders_Beach_2018_05.jpg
+- Ёж 21: Tony Wills, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Young_hedgehog.jpg
+- Фламинго 21: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(7).jpg
+- Слон 22: Timothy A. Gonsalves, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mahout_Bath_Camp_Elephant_Moyar_Mudumalai_Mar21_A7C_00322.jpg
+- Лиса 22: Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_Fox_2025_09_28_02.jpg
+- Медведь 22: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%C3%84ht%C3%A4rin_karhut_3.jpg
+- Кот 22: José Reynaldo da Fonseca, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Gato_(2)_REFON.jpg
+- Пингвины 22: Jopparn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Penguins_at_Boulders_Beach_2018_11.jpg
+- Ёж 22: Ввласенко, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Museum_of_light_fortification_near_Karl%C5%A1tejn._Czech_Republic.jpg
+- Фламинго 22: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(1).jpg
+- Слон 23: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ammu_Juvenile_Camp_Elephant_Mudumalai_Mar21_A7C_00306.jpg
+- Лиса 23: Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_Fox_2025_09_28_03.jpg
+- Медведь 23: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%C3%84ht%C3%A4rin_karhut_11.jpg
+- Кот 23: 0x010C, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:1-month-old_kittens_32.jpg
+- Пингвины 23: Bernard Gagnon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:African_penguin_at_Boulders_Beach_04.jpg
+- Ёж 23: Holger Krisp, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Habichtspilz-Sarcodon-imbricatus.jpg
+- Фламинго 23: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(5).jpg
+- Слон 24: Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pashmina_scarf_with_woven_elephant_design_02.jpg
+- Лиса 24: Uoaei1, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg
+- Медведь 24: kallerna, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ursus_arctos_%C3%84ht%C3%A4ri.jpg
+- Кот 24: Alvesgaspar, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Felis_silvestris_-_July_2007-1.jpg
+- Пингвины 24: Liridon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Penguins_at_Boulders_Beach,_Cape_Town_(18).jpg
+- Ёж 24: Pudelek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:P%C4%9Bchotn%C3%AD_srub_MO-S_19_V_aleji_(2).jpg
+- Фламинго 24: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Courtship_display_by_Dr_Raju_Kasambe_(8).jpg
+- Слон 25: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Roggenmarkt,_Nasenschild_des_ehemaligen_Clubs_%22Elephant%22_--_2021_--_1785.jpg
+- Эдинбургский замок: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg
+- Эдинбургский замок 2: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_St_Margaret%27s_Chapel_20211019.jpg
+- Эдинбургский замок 3: Daniel Kraft, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_gate_20211019.jpg
